@@ -3,7 +3,7 @@
     "handle": "@koraykara6270",
     "url": "https://www.youtube.com/@koraykara6270"
   },
-  "fetchedAt": "2026-11-28T12:58:00.951Z",
+  "fetchedAt": "2026-11-29T13:21:37.235Z",
   "playlists": [
     {
       "id": "PLI2J2W2RuSxQ",
@@ -724,7 +724,7 @@
       "description": "Merhaba,\n\nBugün Longest Common Subsequence (LCS), sorusuna bakarak String'ler içerisinde dinamik programlama konseptine giriş yapmış olduk. Konseptin anlaşılması için en önemli adımları da anlattığım bu videoda bize verilen 2 string içerindeki en uzun ortak alt diziyi nasıl bulabileceğimizi öğreneceksiniz.\n\nProblem Linki: https://leetcode.com/problems/longest-common-subsequence/\n\n#leetcode #dynamicprogramming #recursion #javaprogramming #easysolution #problemsolving #algorithms #datastructures",
       "publishedAt": "2023-11-18T02:42:44-08:00",
       "durationSeconds": 1620,
-      "views": 539,
+      "views": 536,
       "isShort": false,
       "playlists": [
         "PLYz3B3MBs9Emy7PbU195IoM0nSLstjvTh"
@@ -1526,7 +1526,7 @@
       "description": "",
       "publishedAt": null,
       "durationSeconds": 0,
-      "views": 822,
+      "views": 823,
       "isShort": true,
       "playlists": [
         "PLI2J2W2RuSxQ"
@@ -1538,7 +1538,7 @@
       "description": "",
       "publishedAt": null,
       "durationSeconds": 0,
-      "views": 842,
+      "views": 843,
       "isShort": true,
       "playlists": [
         "PLI2J2W2RuSxQ"
@@ -1550,7 +1550,7 @@
       "description": "",
       "publishedAt": null,
       "durationSeconds": 0,
-      "views": 54,
+      "views": 56,
       "isShort": true,
       "playlists": []
     },
@@ -1560,7 +1560,7 @@
       "description": "",
       "publishedAt": null,
       "durationSeconds": 0,
-      "views": 626,
+      "views": 631,
       "isShort": true,
       "playlists": [
         "PLI2J2W2RuSxQ"
@@ -1572,7 +1572,7 @@
       "description": "",
       "publishedAt": null,
       "durationSeconds": 0,
-      "views": 289,
+      "views": 293,
       "isShort": true,
       "playlists": [
         "PLI2J2W2RuSxQ"

@@ -3,7 +3,7 @@
     "handle": "@koraykara6270",
     "url": "https://www.youtube.com/@koraykara6270"
   },
-  "fetchedAt": "2026-11-30T15:24:20.426Z",
+  "fetchedAt": "2026-12-03T03:47:35.631Z",
   "playlists": [
     {
       "id": "PLI2J2W2RuSxQ",
@@ -114,7 +114,7 @@
       "description": "Bu videoda Binary Tree Maximum Path Sum konusunu kapsamlı şekilde ele alıyoruz. Bu problem, tree soruları içinde en çok kafa karıştıran ama mantığı oturduğunda çok hızlı çözülen “klasik”lerden biridir.\n\n✅ Maximum Path Sum nedir?\nBir path (yol), ağaçta bir düğümden başlayıp diğer bir düğümde bitebilir ve path boyunca her adımda parent-child bağlantısını takip eder.\nPath mutlaka root’tan başlamak zorunda değildir ve leaf’te bitmek zorunda da değildir. Önemli olan: Seçtiğin yol üzerindeki düğüm değerlerinin toplamı maksimum olsun.\n\nNeden zor görünüyor?\n\nÇünkü burada iki farklı kavram aynı anda yönetilir:\n\nBir node üzerinden geçen en iyi “tam yol” (left + node + right)\n\nParent’a döndürebileceğin en iyi “tek kol” (node + max(left, right))\nParent’a aynı anda iki kolu birden götüremezsin; çünkü parent ile path birleşirken sadece tek taraftan devam edebilir.\n\nTemel fikir (Bottom-up DFS / Postorder mantığı)\n\nHer node için şu iki şeyi düşünürüz:\n\nA) Downward gain (parent’a dönen değer):\nBu node’dan başlayıp aşağı doğru giden en iyi toplam.\nBurada negatif katkı yapan alt ağaçları genelde 0’a kırpma fikri vardır (negatifse ekleme, yolu kötüleştirir).\n\nB) Global maximum (cevap):\nBu node’u “tepe” kabul edip sol ve sağdan gelen katkıları birleştiririz:\nleftGain + nodeVal + rightGain\nVe bunu global maksimumla kıyaslayıp güncelleriz.\n\nBu yaklaşım sayesinde her node bir kez işlenir, maksimum path sum hızlı ve doğru çıkar.\n\nEdge-case’ler (çok önemli)\n\nAğaçta tüm değerler negatif olabilir. Bu durumda “0’a kırpma” mantığını doğru uygulamak gerekir; genelde cevap en büyük (en az negatif) tek node olur.\n\nBoş ağaç / tek node gibi durumlar\n\nDengesiz (zincir) ağaçlar\n\nKarmaşıklık\n\nZaman: O(n) (her node bir kez ziyaret edilir)\n\nEk bellek: O(h) (recursion stack; h = tree height)\n\nBu dersin sonunda “Maximum Path Sum” probleminin mantığını net oturtacak ve Java ile interview seviyesinde temiz bir çözüm yazabileceksin.\n\n#MaximumPathSum #BinaryTree #MaxPathSum #BinaryTreeProblems #Java #JavaProgramming #BinaryTreeJava #DataStructures #Algorithms #DSA\n#CodingInterview #LeetCode #ComputerScience #DFS #Recursion #PostorderTraversal #TreeDP #DynamicProgramming #TreeAlgorithms #TreeDataStructure\n#DepthFirstSearch #AlgorithmTutorial #CodingTutorial #LearnJava #Programming #Coding #InterviewPrep #SoftwareEngineering #CSFundamentals #ProblemSolving\n#BigO #TimeComplexity #SpaceComplexity #JavaDSA #DataStructuresInJava #CodingQuestions #LeetCodeJava #LeetCodeProblems #BinaryTreeSeries #TechInterview\n#ProblemSolvingJava #BottomUpDP #PathSum #TreePath #MaxSumPath #NegativeValues #GlobalMaximum #DownwardGain #BinaryTrees #RecursionInJava",
       "publishedAt": "2026-03-20T05:54:51-07:00",
       "durationSeconds": 1061,
-      "views": 11,
+      "views": 12,
       "isShort": false,
       "playlists": [
         "PLYz3B3MBs9EkOvN_FsCkInJPJEWEIj9Sv"
@@ -580,7 +580,7 @@
       "description": "Selamlar\n\nBugün çok güzel ve popüler bir soruya bakıyoruz. Soru kısaca bizden bize verilen integer n değeri ile kaç farklı BST üretebileceğimizi soruyor. Videoda probleme nasıl yaklaşılması gerektiği konsept olarak anlatıldıktan sonra problemin çok basit bir kodlamaya nasıl dönüştüğünü göreceksiniz. Sorularınızın olması durumunda yorumlar kısmına beklerim.\n\nİyi seyirler.\n\n#leetcode #dynamicprogramming #recursion #javaprogramming #easysolution #problemsolving #algorithms #datastructures #algorithms #data-structure #algorithms #queue #stack #datastructuresandalgorithms #computerscience #yazılım #yazılımdersleri #yazılımmühendisliği #yazılımgeliştirme #yazılımcı #yazilim #bilgisayarprogramcılığı #bilgisayarmühendisliği #bilgisayarmühendisi #java #javaprogramming #leetcode #leetcodeproblems #leetcodequestions #leetcodechallenge #leetcodejava #leetcodethehardway #geeksforgeeksgate",
       "publishedAt": "2024-04-30T13:49:51-07:00",
       "durationSeconds": 1207,
-      "views": 328,
+      "views": 330,
       "isShort": false,
       "playlists": [
         "PLYz3B3MBs9Emy7PbU195IoM0nSLstjvTh"
@@ -748,7 +748,7 @@
       "description": "Merhaba,\n\nBugün DP on Subsequence konusuyla alakalı bir soru çözeceğiz. Kodlama ve seçip seçmeme (pick-non pick) konseptini içeren bu dinamik programlama sorusunda bize verilen problemleri alt problemlere bölüp optimal çözüme ulaşmayı hedefledik. \n\nO(n) time ve O(1) space ile çözdüğüm videoya bu linkten ulaşabilirsiniz: https://www.youtube.com/watch?v=clFPYPA7ELs&t=9s\n\n#leetcode #dynamicprogramming #recursion #javaprogramming #easysolution #problemsolving #algorithms #datastructures",
       "publishedAt": "2023-11-11T22:00:14-08:00",
       "durationSeconds": 1199,
-      "views": 253,
+      "views": 254,
       "isShort": false,
       "playlists": [
         "PLYz3B3MBs9Emy7PbU195IoM0nSLstjvTh"
@@ -832,7 +832,7 @@
       "description": "Merhaba arkadaşlar! \nBu videoda, \"Maximum Sum of Non-Adjacent Elements\" problemini çözerek dinamik programlamanın temelini öğrenmeyi hedefliyoruz. Java dilini kullanarak adım adım ilerliyoruz ve 1 boyutlu DP konseptini örneklerle açıklıyoruz. En büyük toplamı nasıl elde edebileceğinizi öğrenmek için videoyu sonuna kadar izlemeyi unutmayın. Videoda dinamik programlamada optimizasyon yöntemlerinden olan \"Memoization\" ve \"Tabulation\" yöntemlerine ek olarak \"SPACE OPTİMİZATİON\" metodunu da öğreniyoruz. \n\n Beğenmeyi ve kanala abone olmayı unutmayın, iyi seyirler!\n\n#leetcode #dynamicprogramming #recursion #javaprogramming #easysolution #problemsolving #algorithms #datastructures",
       "publishedAt": "2023-08-20T00:00:11-07:00",
       "durationSeconds": 1714,
-      "views": 731,
+      "views": 732,
       "isShort": false,
       "playlists": [
         "PLYz3B3MBs9Emy7PbU195IoM0nSLstjvTh"
@@ -856,7 +856,7 @@
       "description": "Dinamik programlama konusunda yeni bir seriye başlıyoruz! \n\nSerinin ilk videosu olan bu videoda dinamik programlanın ne olduğunu, ne tarz problemlere uygulanabileceğini ve soruları çözerken sıkça uygulanan optimizasyon tekniklerini açıkladık. \n\nFibonacci sorusunu memoization, tabulation ve space optimizasyon teknikleriyle çözdük. \n\nAbone olmayı unutmayın! 🚀🎥 \n\n#programlama  #DinamikProgramlama #fibonacci \n#leetcode #dynamicprogramming #recursion #javaprogramming #easysolution #problemsolving #algorithms #datastructures",
       "publishedAt": "2023-08-06T02:02:15-07:00",
       "durationSeconds": 1657,
-      "views": 6500,
+      "views": 6600,
       "isShort": false,
       "playlists": [
         "PLYz3B3MBs9Emy7PbU195IoM0nSLstjvTh"
@@ -892,7 +892,7 @@
       "description": "Merhaba arkadaşlar! \n\nBu videoda, LeetCode platformundaki \"Is Graph Bipartite? (Grafik İki Parçalı mı?)\" sorusunu çözeceğim. Bu soru, graf teorisi ve derinlik öncelikli arama (DFS) veya genişlik öncelikli arama (BFS) kullanarak çözebileceğimiz bir problemdir. (Ben videoda BFS yöntemini kullandım.)\n\nSorun kısaca şöyle: Bize bir graf veriliyor ve bu grafın düğümlerini iki gruba ayırmamızı istiyor. Her iki gruptaki düğümler, grafın kenarlarıyla bağlanmaması gerek. Yani, aynı gruptaki düğümler arasında kenar olmamalıdır. Amacımız, verilen grafın iki renk kullanarak iki gruba ayrılıp ayrılamayacağını belirlemektir. Bu tür problemler, sosyal ağ analizi, harita düzenleme ve veritabanı yönetimi gibi birçok alanda uygulamalı olarak karşımıza çıkabilir.\n\nBu videoyu izleyerek, \"Is Bipartite?\" sorusunun nasıl çözüleceğini adım adım göreceksiniz. Graf teorisine ve DFS/BFS algoritmalarının nasıl uygulanacağına dair temel bilgilere sahip olacaksınız.\n\nAyrıca, çözümün karmaşıklığı ve neden bu yaklaşımın tercih edildiğini de açıklayarak, algoritmanın nasıl çalıştığını daha iyi anlamış olacaksınız.\n\nKanalıma abone olmayı ve videoyu beğenmeyi unutmayın, böylece algoritmalar ve programlama konularında daha fazla içerik üretmeme destek olmuş olursunuz.\n\nTeşekkürler, iyi seyirler!",
       "publishedAt": "2023-07-18T07:30:04-07:00",
       "durationSeconds": 1716,
-      "views": 233,
+      "views": 234,
       "isShort": false,
       "playlists": [
         "PLYz3B3MBs9EmEtbovIpZHZ2dyQF5AGJIX"
@@ -904,7 +904,7 @@
       "description": "",
       "publishedAt": "2023-07-17T13:27:34-07:00",
       "durationSeconds": 50,
-      "views": 359,
+      "views": 360,
       "isShort": true,
       "playlists": [
         "PLYz3B3MBs9EmEtbovIpZHZ2dyQF5AGJIX"
@@ -952,7 +952,7 @@
       "description": "Bugün Graf'larda önemli konseptlerden biri olan derinlik öncelikli sıralama (DFS) konusunu işledik ve konsepti pekiştiren bir soruyu kodladık.",
       "publishedAt": "2023-06-29T03:33:42-07:00",
       "durationSeconds": 736,
-      "views": 235,
+      "views": 236,
       "isShort": false,
       "playlists": [
         "PLYz3B3MBs9EmEtbovIpZHZ2dyQF5AGJIX"
@@ -1012,7 +1012,7 @@
       "description": "Leetcode BLIND-75 Solutions: https://www.youtube.com/playlist?list=PLYz3B3MBs9EnnNxfkOZwbchV34b84H_1_\n\nProblem Link: https://leetcode.com/problems/number-of-provinces/description/\n\nBlind 75 Solutions Spread Sheet: https://docs.google.com/spreadsheets/d/1AoIbF_6hTNqNWyqk70MnpquTFKUhX0JCqqk7woqN7AQ/edit?usp=sharing\n\n#coding #programming #codinginterview #softwareengineering #javaprogramming #java",
       "publishedAt": "2023-06-11T10:39:42-07:00",
       "durationSeconds": 1152,
-      "views": 491,
+      "views": 493,
       "isShort": false,
       "playlists": [
         "PLYz3B3MBs9EmEtbovIpZHZ2dyQF5AGJIX"
@@ -1092,7 +1092,7 @@
       "description": "Leetcode BLIND-75 Solutions: https://www.youtube.com/playlist?list=PLYz3B3MBs9EnnNxfkOZwbchV34b84H_1_\n\nProblem Link: https://leetcode.com/problems/subsets/description/\n\nBlind 75 Solutions Spread Sheet: https://docs.google.com/spreadsheets/d/1AoIbF_6hTNqNWyqk70MnpquTFKUhX0JCqqk7woqN7AQ/edit?usp=sharing\n\n#coding #programming #codinginterview #softwareengineering #javaprogramming #java",
       "publishedAt": "2023-05-29T10:38:31-07:00",
       "durationSeconds": 1150,
-      "views": 193,
+      "views": 196,
       "isShort": false,
       "playlists": [
         "PLYz3B3MBs9En1ER9rSSg6lP9jLm6f_OXt"
@@ -1526,7 +1526,7 @@
       "description": "",
       "publishedAt": null,
       "durationSeconds": 0,
-      "views": 823,
+      "views": 827,
       "isShort": true,
       "playlists": [
         "PLI2J2W2RuSxQ"
@@ -1538,7 +1538,7 @@
       "description": "",
       "publishedAt": null,
       "durationSeconds": 0,
-      "views": 843,
+      "views": 845,
       "isShort": true,
       "playlists": [
         "PLI2J2W2RuSxQ"
@@ -1550,7 +1550,7 @@
       "description": "",
       "publishedAt": null,
       "durationSeconds": 0,
-      "views": 58,
+      "views": 63,
       "isShort": true,
       "playlists": []
     },
@@ -1560,7 +1560,7 @@
       "description": "",
       "publishedAt": null,
       "durationSeconds": 0,
-      "views": 633,
+      "views": 635,
       "isShort": true,
       "playlists": [
         "PLI2J2W2RuSxQ"
@@ -1608,7 +1608,7 @@
       "description": "",
       "publishedAt": null,
       "durationSeconds": 0,
-      "views": 248,
+      "views": 250,
       "isShort": true,
       "playlists": [
         "PLI2J2W2RuSxQ"

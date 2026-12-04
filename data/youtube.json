@@ -3,7 +3,7 @@
     "handle": "@koraykara6270",
     "url": "https://www.youtube.com/@koraykara6270"
   },
-  "fetchedAt": "2026-12-03T03:47:35.631Z",
+  "fetchedAt": "2026-12-04T05:12:19.160Z",
   "playlists": [
     {
       "id": "PLI2J2W2RuSxQ",
@@ -222,7 +222,7 @@
       "description": "Bu videoda Binary Tree Inorder Traversal konusunu kapsamlı şekilde ele alıyoruz. Inorder traversal, bir binary tree’de düğümleri belirli bir sırayla ziyaret etme yöntemidir ve temel kuralı şudur:\n\n✅ Inorder sırası: Left → Root → Right\n\nBu yaklaşım özellikle Binary Search Tree (BST) yapılarında çok kritik bir yere sahiptir; çünkü BST üzerinde inorder traversal uyguladığınızda, düğümler genellikle küçükten büyüğe sıralı şekilde elde edilir (BST kuralı: sol alt ağaç - kök - sağ alt ağaç). Bu yüzden inorder traversal, “ağacı sıralı olarak okumak”, “veriyi artan sırada almak”, “BST doğrulamak” gibi birçok problemde en temel araçlardan biridir.\n\nBu videoda öğreneceklerin\n\nInorder traversal mantığı: Neden önce sol alt ağaç, sonra kök, sonra sağ alt ağaç?\n\nRecursive yaklaşım: En yaygın ve en anlaşılır yöntem. Çağrı yığını (call stack) nasıl çalışır?\n\nIterative yaklaşım (Stack ile): Recursion kullanmadan inorder nasıl yazılır? Stack neden gerekiyor?\n\nTraversal karşılaştırması: Preorder / Inorder / Postorder farkı, hangi senaryoda hangisi seçilir?\n\nKarmaşıklık:\n\nZaman: O(n) (her node bir kez ziyaret edilir)\n\nEk bellek: recursive’de O(h) (ağacın yüksekliği), iterative’de de stack nedeniyle benzer\n\nSık yapılan hatalar: “Left-Root-Right” sırasını karıştırmak, stack kullanımında yanlış push/pop, null kontrolleri.\n\n📌 Eğer ağaç (tree) sorularında zorlanıyorsan, inorder traversal’ı iyi oturtmak sana hem LeetCode sorularında hem de coding interview’lerde ciddi hız kazandırır.\n\n#BinaryTree#InorderTraversal#Inorder#TreeTraversal#DFS#DepthFirstSearch#DataStructures#Algorithms#DSA#CodingInterview#LeetCode#Java#JavaProgramming#ComputerScience#BinarySearchTree#BST#Recursive#Recursion#Stack#IterativeTraversal#TreeAlgorithms#TreeDataStructure#BinaryTrees#LeetCodeJava#InterviewPrep#SoftwareEngineering#AlgorithmTutorial#DataStructuresInJava#TreeProblems#TraversalAlgorithms#InorderTraversalJava#BinaryTreeJava#BSTTraversal#SortedTraversal#TreeBasics#TreeConcepts#CodingTutorial#LearnJava#Programming#Coding#TechInterview#CSFundamentals#ProblemSolving#BigO#TimeComplexity#SpaceComplexity#CallStack#StackDataStructure#CodingQuestions#LeetCodeProblems",
       "publishedAt": "2026-01-25T04:01:59-08:00",
       "durationSeconds": 341,
-      "views": 54,
+      "views": 55,
       "isShort": false,
       "playlists": [
         "PLYz3B3MBs9EkOvN_FsCkInJPJEWEIj9Sv"
@@ -340,7 +340,7 @@
       "description": "Konuğum Ömer Güray, “Mülakatta algoritmaya mı yoksa system design’a mı ağırlık verilmeli?” sorusuna kendi stratejisiyle cevap veriyor.\nTam bölümü burada bulabilirsin: Microsoft’ta Yazılımcı Olmak | Silikon Vadisi Mülakatları, Kanada’ya Göç, FAANG Tavsiyeleri\n\n#Microsoft #FAANG #InterviewPrep #Algorithms #SystemDesign #SilikonVadisi #Yazılım #Algorithms #SystemDesign #Microsoft\n#FAANG #CodingInterview #SoftwareEngineer\n#LeetCode #DataStructures #SystemDesignInterview\n#SilikonVadisi #KanadaGöç #YurtDışındaYazılım\n#TechCareer #InterviewTips",
       "publishedAt": "2025-11-12T10:18:17-08:00",
       "durationSeconds": 80,
-      "views": 1700,
+      "views": 1800,
       "isShort": true,
       "playlists": [
         "PLYz3B3MBs9EloJsM4oRSxp_nqiAAo5X1I"
@@ -976,7 +976,7 @@
       "description": "Merhaba!\nBugün Bağlı Bileşenler (Connected Components) kavramının ne olduğunu ve günlük hayat problemlerine nasıl uygulanabilir olduğunu öğrendik. Bir kodlama sorusu çözerek de bu konuyu pekiştirmeyi hedefledik.\nİyi seyirler.",
       "publishedAt": "2023-06-25T08:00:43-07:00",
       "durationSeconds": 651,
-      "views": 358,
+      "views": 359,
       "isShort": false,
       "playlists": [
         "PLYz3B3MBs9EmEtbovIpZHZ2dyQF5AGJIX"
@@ -1560,7 +1560,7 @@
       "description": "",
       "publishedAt": null,
       "durationSeconds": 0,
-      "views": 635,
+      "views": 640,
       "isShort": true,
       "playlists": [
         "PLI2J2W2RuSxQ"

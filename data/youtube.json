@@ -3,7 +3,7 @@
     "handle": "@koraykara6270",
     "url": "https://www.youtube.com/@koraykara6270"
   },
-  "fetchedAt": "2026-12-07T15:15:34.243Z",
+  "fetchedAt": "2026-12-08T15:28:56.684Z",
   "playlists": [
     {
       "id": "PLI2J2W2RuSxQ",
@@ -352,7 +352,7 @@
       "description": "Günde 1 LeetCode serimizde bugün Climbing Stairs (LC70) sorununu memoization (top-down DP) ile çözdük. 🪜\nFikir: f(n) = f(n-1) + f(n-2) → sonuçları cache’leyip tekrar hesaplamayı önlüyoruz.\nZaman: O(n) | Bellek: O(n)\n\nDaha fazla DP için abone olmayı unutma! 🔔\n\n#leetcode #uniquepaths #dynamicprogramming #leetcode75 #leetcodeproblems #dailycodingproblem #programming #computerscience #dsa #algorithms #datastructures #interviewprep #codinginterview #softwareengineering #devcommunity #codinglife #csstudent #technicalinterview #gridproblems #javaprogramming #pythoncode #100daysofcode #youtubeshorts #shorts #techshorts #viralshorts #studytok #studywithme #techcareer #developerlife #climbingstairs",
       "publishedAt": "2025-10-12T11:20:00-07:00",
       "durationSeconds": 359,
-      "views": 77,
+      "views": 78,
       "isShort": false,
       "playlists": [
         "PLYz3B3MBs9ElzrEysyDA9k4K_5KTWvHa6"
@@ -460,7 +460,7 @@
       "description": "Bu bölümde konuğum Hüseyin Ömer ile yazılım kariyerinde yurt dışına açılma yolculuğunu konuştuk. Türkiye’den Kanada’ya göç, ardından Microsoft’ta yazılımcı olarak işe başlama süreci, Silikon Vadisi tarzı mülakatlar ve FAANG’e giriş için altın değerinde tavsiyeler bu videoda!\n\nKonuştuğumuz Başlıca Konular:\n\nKanada’ya göç süreci ve yazılımcı olarak yerleşmek\n\nMicrosoft mülakatları nasıl geçiyor?\n\nLeetCode ve teknik hazırlık süreci\n\nGitHub projeleri, sistem tasarımı ve algoritmalar\n\nFAANG’e başvuran Türk yazılımcılara özel öneriler\n\nEğer sen de yazılım kariyerini yurt dışına taşımayı düşünüyorsan ya da FAANG şirketlerine hazırlanıyorsan, bu videoyu mutlaka sonuna kadar izle!\n\n📌 Konuğum Hüseyin Ömer Güray hakkında:\n\n🔗 LinkedIn: linkedin.com/in/huseyinomerguray\n🌐 Projesi: cornerstrikers.com\n\n🔔 Abone olmayı unutma ve videoyu beğenerek bize destek olabilirsin!",
       "publishedAt": "2025-05-02T10:00:20-07:00",
       "durationSeconds": 3711,
-      "views": 839,
+      "views": 843,
       "isShort": false,
       "playlists": [
         "PLYz3B3MBs9Ekp3zlDQ7POJ2h8f2VNamPx"
@@ -580,7 +580,7 @@
       "description": "Selamlar\n\nBugün çok güzel ve popüler bir soruya bakıyoruz. Soru kısaca bizden bize verilen integer n değeri ile kaç farklı BST üretebileceğimizi soruyor. Videoda probleme nasıl yaklaşılması gerektiği konsept olarak anlatıldıktan sonra problemin çok basit bir kodlamaya nasıl dönüştüğünü göreceksiniz. Sorularınızın olması durumunda yorumlar kısmına beklerim.\n\nİyi seyirler.\n\n#leetcode #dynamicprogramming #recursion #javaprogramming #easysolution #problemsolving #algorithms #datastructures #algorithms #data-structure #algorithms #queue #stack #datastructuresandalgorithms #computerscience #yazılım #yazılımdersleri #yazılımmühendisliği #yazılımgeliştirme #yazılımcı #yazilim #bilgisayarprogramcılığı #bilgisayarmühendisliği #bilgisayarmühendisi #java #javaprogramming #leetcode #leetcodeproblems #leetcodequestions #leetcodechallenge #leetcodejava #leetcodethehardway #geeksforgeeksgate",
       "publishedAt": "2024-04-30T13:49:51-07:00",
       "durationSeconds": 1207,
-      "views": 332,
+      "views": 333,
       "isShort": false,
       "playlists": [
         "PLYz3B3MBs9Emy7PbU195IoM0nSLstjvTh"
@@ -700,7 +700,7 @@
       "description": "Merhaba\n\nBugün LCS sorusunun devamı niteliğinde bir soruya bakacağız. Geçtiğimiz 2 videoda LCS problemini memoization ve tabulation yöntemlerini kullanarak çözmüştük. Bu videoda da bize verilen 2 string'in LCS string değerini tabulation yöntemindeki dp array'ini kullanarak bulmaya çalıştık. \n\nİyi seyirller...\n\n#leetcode #dynamicprogramming #recursion #javaprogramming #easysolution #problemsolving #algorithms #datastructures",
       "publishedAt": "2023-11-28T13:00:33-08:00",
       "durationSeconds": 1015,
-      "views": 379,
+      "views": 380,
       "isShort": false,
       "playlists": [
         "PLYz3B3MBs9Emy7PbU195IoM0nSLstjvTh"
@@ -712,7 +712,7 @@
       "description": "Selamlar,\n\nBugün serinin bir önceki videosundaki soruyu memoization optimizasyon yöntemini  kullanarak çözmüştük. Bu videoda bu yöntemi kullanarak nasıl tabulation yöntemiyle çevirebileceğimizi göreceğiz.\n\n#leetcode #dynamicprogramming #recursion #javaprogramming #easysolution #problemsolving #algorithms #datastructures",
       "publishedAt": "2023-11-22T07:00:31-08:00",
       "durationSeconds": 942,
-      "views": 358,
+      "views": 359,
       "isShort": false,
       "playlists": [
         "PLYz3B3MBs9Emy7PbU195IoM0nSLstjvTh"
@@ -724,7 +724,7 @@
       "description": "Merhaba,\n\nBugün Longest Common Subsequence (LCS), sorusuna bakarak String'ler içerisinde dinamik programlama konseptine giriş yapmış olduk. Konseptin anlaşılması için en önemli adımları da anlattığım bu videoda bize verilen 2 string içerindeki en uzun ortak alt diziyi nasıl bulabileceğimizi öğreneceksiniz.\n\nProblem Linki: https://leetcode.com/problems/longest-common-subsequence/\n\n#leetcode #dynamicprogramming #recursion #javaprogramming #easysolution #problemsolving #algorithms #datastructures",
       "publishedAt": "2023-11-18T02:42:44-08:00",
       "durationSeconds": 1620,
-      "views": 540,
+      "views": 542,
       "isShort": false,
       "playlists": [
         "PLYz3B3MBs9Emy7PbU195IoM0nSLstjvTh"
@@ -820,7 +820,7 @@
       "description": "Merhaba arkadaşlar! \n\nBu videoda, LeetCode'in zorlu sorularından biri olan 'House Robber 2' sorusunun çözümünü inceleyeceğiz. \n\nSorunun mantığını, stratejisini ve kodlama adımlarını öğrenmek için videonun konsepti anlattığım kısmını izlemeyi unutmayın.\n\nSorularınız veya yorumlarınız varsa lütfen paylaşın. Abone olmayı ve beğenmeyi unutmayın, böylece daha fazla programlama içeriği için bildirimleri alabilirsiniz. \n\nİyi seyirler.\n\n#leetcode #dynamicprogramming #recursion #javaprogramming #easysolution #problemsolving #algorithms #datastructures",
       "publishedAt": "2023-09-03T01:53:30-07:00",
       "durationSeconds": 1222,
-      "views": 589,
+      "views": 590,
       "isShort": false,
       "playlists": [
         "PLYz3B3MBs9Emy7PbU195IoM0nSLstjvTh"
@@ -856,7 +856,7 @@
       "description": "Dinamik programlama konusunda yeni bir seriye başlıyoruz! \n\nSerinin ilk videosu olan bu videoda dinamik programlanın ne olduğunu, ne tarz problemlere uygulanabileceğini ve soruları çözerken sıkça uygulanan optimizasyon tekniklerini açıkladık. \n\nFibonacci sorusunu memoization, tabulation ve space optimizasyon teknikleriyle çözdük. \n\nAbone olmayı unutmayın! 🚀🎥 \n\n#programlama  #DinamikProgramlama #fibonacci \n#leetcode #dynamicprogramming #recursion #javaprogramming #easysolution #problemsolving #algorithms #datastructures",
       "publishedAt": "2023-08-06T02:02:15-07:00",
       "durationSeconds": 1657,
-      "views": 6600,
+      "views": 6700,
       "isShort": false,
       "playlists": [
         "PLYz3B3MBs9Emy7PbU195IoM0nSLstjvTh"
@@ -892,7 +892,7 @@
       "description": "Merhaba arkadaşlar! \n\nBu videoda, LeetCode platformundaki \"Is Graph Bipartite? (Grafik İki Parçalı mı?)\" sorusunu çözeceğim. Bu soru, graf teorisi ve derinlik öncelikli arama (DFS) veya genişlik öncelikli arama (BFS) kullanarak çözebileceğimiz bir problemdir. (Ben videoda BFS yöntemini kullandım.)\n\nSorun kısaca şöyle: Bize bir graf veriliyor ve bu grafın düğümlerini iki gruba ayırmamızı istiyor. Her iki gruptaki düğümler, grafın kenarlarıyla bağlanmaması gerek. Yani, aynı gruptaki düğümler arasında kenar olmamalıdır. Amacımız, verilen grafın iki renk kullanarak iki gruba ayrılıp ayrılamayacağını belirlemektir. Bu tür problemler, sosyal ağ analizi, harita düzenleme ve veritabanı yönetimi gibi birçok alanda uygulamalı olarak karşımıza çıkabilir.\n\nBu videoyu izleyerek, \"Is Bipartite?\" sorusunun nasıl çözüleceğini adım adım göreceksiniz. Graf teorisine ve DFS/BFS algoritmalarının nasıl uygulanacağına dair temel bilgilere sahip olacaksınız.\n\nAyrıca, çözümün karmaşıklığı ve neden bu yaklaşımın tercih edildiğini de açıklayarak, algoritmanın nasıl çalıştığını daha iyi anlamış olacaksınız.\n\nKanalıma abone olmayı ve videoyu beğenmeyi unutmayın, böylece algoritmalar ve programlama konularında daha fazla içerik üretmeme destek olmuş olursunuz.\n\nTeşekkürler, iyi seyirler!",
       "publishedAt": "2023-07-18T07:30:04-07:00",
       "durationSeconds": 1716,
-      "views": 234,
+      "views": 235,
       "isShort": false,
       "playlists": [
         "PLYz3B3MBs9EmEtbovIpZHZ2dyQF5AGJIX"
@@ -940,7 +940,7 @@
       "description": "Bu videoda Flood Fill algoritmasını kodladık. Soruyu çözmeden önce konsept olarak hangi traversal (graf'da düğümler arası geçiş) tekniğini kullanacağımızı belirledik.",
       "publishedAt": "2023-06-30T08:00:54-07:00",
       "durationSeconds": 763,
-      "views": 317,
+      "views": 318,
       "isShort": false,
       "playlists": [
         "PLYz3B3MBs9EmEtbovIpZHZ2dyQF5AGJIX"
@@ -1526,7 +1526,7 @@
       "description": "",
       "publishedAt": null,
       "durationSeconds": 0,
-      "views": 830,
+      "views": 831,
       "isShort": true,
       "playlists": [
         "PLI2J2W2RuSxQ"
@@ -1550,7 +1550,7 @@
       "description": "",
       "publishedAt": null,
       "durationSeconds": 0,
-      "views": 67,
+      "views": 68,
       "isShort": true,
       "playlists": []
     },
@@ -1560,7 +1560,7 @@
       "description": "",
       "publishedAt": null,
       "durationSeconds": 0,
-      "views": 649,
+      "views": 650,
       "isShort": true,
       "playlists": [
         "PLI2J2W2RuSxQ"
@@ -1608,7 +1608,7 @@
       "description": "",
       "publishedAt": null,
       "durationSeconds": 0,
-      "views": 270,
+      "views": 273,
       "isShort": true,
       "playlists": [
         "PLI2J2W2RuSxQ"

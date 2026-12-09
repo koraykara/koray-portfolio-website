@@ -3,7 +3,7 @@
     "handle": "@koraykara6270",
     "url": "https://www.youtube.com/@koraykara6270"
   },
-  "fetchedAt": "2026-12-08T15:28:56.684Z",
+  "fetchedAt": "2026-12-09T17:54:44.425Z",
   "playlists": [
     {
       "id": "PLI2J2W2RuSxQ",
@@ -460,7 +460,7 @@
       "description": "Bu bölümde konuğum Hüseyin Ömer ile yazılım kariyerinde yurt dışına açılma yolculuğunu konuştuk. Türkiye’den Kanada’ya göç, ardından Microsoft’ta yazılımcı olarak işe başlama süreci, Silikon Vadisi tarzı mülakatlar ve FAANG’e giriş için altın değerinde tavsiyeler bu videoda!\n\nKonuştuğumuz Başlıca Konular:\n\nKanada’ya göç süreci ve yazılımcı olarak yerleşmek\n\nMicrosoft mülakatları nasıl geçiyor?\n\nLeetCode ve teknik hazırlık süreci\n\nGitHub projeleri, sistem tasarımı ve algoritmalar\n\nFAANG’e başvuran Türk yazılımcılara özel öneriler\n\nEğer sen de yazılım kariyerini yurt dışına taşımayı düşünüyorsan ya da FAANG şirketlerine hazırlanıyorsan, bu videoyu mutlaka sonuna kadar izle!\n\n📌 Konuğum Hüseyin Ömer Güray hakkında:\n\n🔗 LinkedIn: linkedin.com/in/huseyinomerguray\n🌐 Projesi: cornerstrikers.com\n\n🔔 Abone olmayı unutma ve videoyu beğenerek bize destek olabilirsin!",
       "publishedAt": "2025-05-02T10:00:20-07:00",
       "durationSeconds": 3711,
-      "views": 843,
+      "views": 846,
       "isShort": false,
       "playlists": [
         "PLYz3B3MBs9Ekp3zlDQ7POJ2h8f2VNamPx"
@@ -580,7 +580,7 @@
       "description": "Selamlar\n\nBugün çok güzel ve popüler bir soruya bakıyoruz. Soru kısaca bizden bize verilen integer n değeri ile kaç farklı BST üretebileceğimizi soruyor. Videoda probleme nasıl yaklaşılması gerektiği konsept olarak anlatıldıktan sonra problemin çok basit bir kodlamaya nasıl dönüştüğünü göreceksiniz. Sorularınızın olması durumunda yorumlar kısmına beklerim.\n\nİyi seyirler.\n\n#leetcode #dynamicprogramming #recursion #javaprogramming #easysolution #problemsolving #algorithms #datastructures #algorithms #data-structure #algorithms #queue #stack #datastructuresandalgorithms #computerscience #yazılım #yazılımdersleri #yazılımmühendisliği #yazılımgeliştirme #yazılımcı #yazilim #bilgisayarprogramcılığı #bilgisayarmühendisliği #bilgisayarmühendisi #java #javaprogramming #leetcode #leetcodeproblems #leetcodequestions #leetcodechallenge #leetcodejava #leetcodethehardway #geeksforgeeksgate",
       "publishedAt": "2024-04-30T13:49:51-07:00",
       "durationSeconds": 1207,
-      "views": 333,
+      "views": 335,
       "isShort": false,
       "playlists": [
         "PLYz3B3MBs9Emy7PbU195IoM0nSLstjvTh"
@@ -892,7 +892,7 @@
       "description": "Merhaba arkadaşlar! \n\nBu videoda, LeetCode platformundaki \"Is Graph Bipartite? (Grafik İki Parçalı mı?)\" sorusunu çözeceğim. Bu soru, graf teorisi ve derinlik öncelikli arama (DFS) veya genişlik öncelikli arama (BFS) kullanarak çözebileceğimiz bir problemdir. (Ben videoda BFS yöntemini kullandım.)\n\nSorun kısaca şöyle: Bize bir graf veriliyor ve bu grafın düğümlerini iki gruba ayırmamızı istiyor. Her iki gruptaki düğümler, grafın kenarlarıyla bağlanmaması gerek. Yani, aynı gruptaki düğümler arasında kenar olmamalıdır. Amacımız, verilen grafın iki renk kullanarak iki gruba ayrılıp ayrılamayacağını belirlemektir. Bu tür problemler, sosyal ağ analizi, harita düzenleme ve veritabanı yönetimi gibi birçok alanda uygulamalı olarak karşımıza çıkabilir.\n\nBu videoyu izleyerek, \"Is Bipartite?\" sorusunun nasıl çözüleceğini adım adım göreceksiniz. Graf teorisine ve DFS/BFS algoritmalarının nasıl uygulanacağına dair temel bilgilere sahip olacaksınız.\n\nAyrıca, çözümün karmaşıklığı ve neden bu yaklaşımın tercih edildiğini de açıklayarak, algoritmanın nasıl çalıştığını daha iyi anlamış olacaksınız.\n\nKanalıma abone olmayı ve videoyu beğenmeyi unutmayın, böylece algoritmalar ve programlama konularında daha fazla içerik üretmeme destek olmuş olursunuz.\n\nTeşekkürler, iyi seyirler!",
       "publishedAt": "2023-07-18T07:30:04-07:00",
       "durationSeconds": 1716,
-      "views": 235,
+      "views": 238,
       "isShort": false,
       "playlists": [
         "PLYz3B3MBs9EmEtbovIpZHZ2dyQF5AGJIX"
@@ -1012,7 +1012,7 @@
       "description": "Leetcode BLIND-75 Solutions: https://www.youtube.com/playlist?list=PLYz3B3MBs9EnnNxfkOZwbchV34b84H_1_\n\nProblem Link: https://leetcode.com/problems/number-of-provinces/description/\n\nBlind 75 Solutions Spread Sheet: https://docs.google.com/spreadsheets/d/1AoIbF_6hTNqNWyqk70MnpquTFKUhX0JCqqk7woqN7AQ/edit?usp=sharing\n\n#coding #programming #codinginterview #softwareengineering #javaprogramming #java",
       "publishedAt": "2023-06-11T10:39:42-07:00",
       "durationSeconds": 1152,
-      "views": 494,
+      "views": 495,
       "isShort": false,
       "playlists": [
         "PLYz3B3MBs9EmEtbovIpZHZ2dyQF5AGJIX"
@@ -1526,7 +1526,7 @@
       "description": "",
       "publishedAt": null,
       "durationSeconds": 0,
-      "views": 831,
+      "views": 832,
       "isShort": true,
       "playlists": [
         "PLI2J2W2RuSxQ"
@@ -1550,7 +1550,7 @@
       "description": "",
       "publishedAt": null,
       "durationSeconds": 0,
-      "views": 68,
+      "views": 69,
       "isShort": true,
       "playlists": []
     },
@@ -1608,7 +1608,7 @@
       "description": "",
       "publishedAt": null,
       "durationSeconds": 0,
-      "views": 273,
+      "views": 274,
       "isShort": true,
       "playlists": [
         "PLI2J2W2RuSxQ"

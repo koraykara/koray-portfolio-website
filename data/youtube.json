@@ -3,7 +3,7 @@
     "handle": "@koraykara6270",
     "url": "https://www.youtube.com/@koraykara6270"
   },
-  "fetchedAt": "2026-12-11T20:49:45.150Z",
+  "fetchedAt": "2026-12-12T19:37:46.662Z",
   "playlists": [
     {
       "id": "PLI2J2W2RuSxQ",
@@ -78,7 +78,7 @@
       "description": "Bu videoda Binary Tree Right View ve Left View kavramlarını kapsamlı şekilde ele alıyoruz. “View” problemlerinde amaç şudur:\n\n✅ Left View: Ağaca soldan baktığında her seviyede görünen ilk düğümler\n✅ Right View: Ağaca sağdan baktığında her seviyede görünen son düğümler\n\nYani aslında bu problem, tree’yi level level düşündüğünde her level’dan sadece 1 tane temsilci node seçmek demektir.\n\nNeden önemli?\n\nRight/Left view soruları, tree’de:\n\nLevel order (BFS) mantığını\n\nveya DFS ile level takip etmeyi\nöğreten çok güçlü problemlerdir. Ayrıca LeetCode “Binary Tree Right Side View” gibi klasik soruların temelidir.\n\nYaklaşım 1: BFS (Level Order) ile çözüm (en net yöntem)\n\nBFS ile:\n\nQueue’ya root’u koyarsın\n\nHer seviyede levelSize kadar node’u sırayla pop edersin\n\nLeft view için: o seviyede pop edilen ilk node’u kaydedersin\n\nRight view için: o seviyede pop edilen son node’u kaydedersin\n\nÇocukları queue’ya ekleyip sonraki seviyeye geçersin\n\nBu yöntem hem anlaşılır hem de doğru “level-by-level” yaklaşımıyla sorunu çözer.\n\nYaklaşım 2: DFS ile çözüm (recursion + level)\n\nDFS’te kritik fikir:\n\nHer node’a bir level (depth) bilgisi taşırsın\n\nBir seviyeyi ilk kez gördüğünde listeye eklersin\n\nRight view istiyorsan DFS’te genelde önce right, sonra left gezersin.\nLeft view istiyorsan önce left, sonra right gezersin.\nÇünkü “ilk görülen node” o seviyenin view sonucu olur.\n\nEdge-case’ler\n\nBoş ağaç\n\nTek node\n\nDengesiz (zincir) ağaçlar\n\nAynı seviyede kaç node olduğu (BFS’te levelSize yönetimi)\n\nKarmaşıklık\n\nZaman: O(n) (her node en fazla bir kez işlenir)\n\nEk bellek:\n\nBFS: O(w) (en geniş seviyedeki node sayısı)\n\nDFS: O(h) (ağacın yüksekliği, recursion stack)\n\nBu dersin sonunda right/left view sorularını hem BFS hem DFS ile rahatça çözebilecek ve tree’de “level mantığı”nı çok daha sağlam oturtmuş olacaksın.\n\n#BinaryTree #RightView #LeftView #RightSideView #LeftSideView #TreeView #Java #JavaProgramming #BinaryTreeJava #DataStructures\n#Algorithms #DSA #CodingInterview #LeetCode #ComputerScience #TreeProblems #TreeTraversal #BFS #DFS #LevelOrderTraversal\n#BreadthFirstSearch #DepthFirstSearch #Queue #Recursion #TreeAlgorithms #TreeDataStructure #TraversalAlgorithms #CodingTutorial #LearnJava #Programming\n#Coding #InterviewPrep #SoftwareEngineering #CSFundamentals #ProblemSolving #BigO #TimeComplexity #SpaceComplexity #JavaDSA #DataStructuresInJava\n#AlgorithmTutorial #CodingQuestions #LeetCodeJava #LeetCodeProblems #BinaryTreeSeries #TechInterview #ProblemSolvingJava #TreePatterns #LevelBasedProblems #TreeConcepts",
       "publishedAt": "2026-03-20T06:11:12-07:00",
       "durationSeconds": 770,
-      "views": 96,
+      "views": 98,
       "isShort": false,
       "playlists": [
         "PLYz3B3MBs9EkOvN_FsCkInJPJEWEIj9Sv"
@@ -90,7 +90,7 @@
       "description": "Bu videoda Binary Tree Zig-Zag (Spiral) Traversal konusunu kapsamlı şekilde ele alıyoruz. Zig-zag traversal, tree’yi level level (seviye seviye) gezer ama her seviyede yönü değiştirir:\n\n✅ Zig-zag mantığı:\n\nseviye: soldan sağa\n\nseviye: sağdan sola\n\nseviye: soldan sağa\n\n… böyle devam eder\n\nYani aslında bu problem, Level Order Traversal (BFS) üzerine “her seviyede yön değiştir” kuralı eklenmiş halidir. Bu yüzden level order’ı iyi anladıysan zig-zag da çok hızlı oturur.\n\nZig-zag traversal nerelerde kullanılır?\n\nHer seviyeyi ayrı ayrı işleyip yön değiştirmen gereken problemlerde\n\n“Zigzag Level Order Traversal” gibi LeetCode sorularında\n\nTree üzerinde “katman + yön” bilgisi istenen durumlarda\n\nYaklaşım 1: BFS (Queue) + yön bayrağı (en yaygın)\n\nTemel fikir:\n\nQueue ile level order gibi gez\n\nHer seviyede levelSize kadar node işlersin\n\nO seviyenin sonucunu:\n\nsoldan sağa gideceksen normal sırayla ekle\n\nsağdan sola gideceksen ters sırayla ekle (ör. index ile tersten yerleştir veya sona eklemek yerine başa ekle)\n\nHer seviye bitince yönü değiştir (leftToRight = !leftToRight)\n\nBu yöntem hem anlaşılır hem de interview’larda en çok beklenen çözümlerden biridir.\n\nYaklaşım 2: 2 Stack (klasik spiral çözüm)\n\nBazı çözümlerde 2 stack kullanılır:\n\nBir stack “soldan sağa” seviye için,\n\nDiğeri “sağdan sola” seviye için çalışır.\nBir stack boşalınca diğerine geçilir ve yön otomatik olarak değişmiş olur.\n\nEdge-case’ler\n\nBoş ağaç\n\nTek node\n\nÇok dengesiz (zincir) ağaç\n\nHer seviyede kaç node olduğu (levelSize) yönetimi\n\nKarmaşıklık\n\nZaman: O(n) (her node bir kez işlenir)\n\nEk bellek: O(w) (queue en geniş seviyeye kadar büyüyebilir; w = maximum width)\n\nBu dersin sonunda zig-zag traversal’ı Java’da rahatça yazabilecek ve level tabanlı traversal sorularında yön değiştirme mantığını sağlam şekilde oturtmuş olacaksın.\n\n#ZigZagTraversal #SpiralTraversal #BinaryTree #ZigzagLevelOrder #LevelOrderTraversal #BFS #TreeTraversal #Java #JavaProgramming #DataStructures\n#Algorithms #DSA #CodingInterview #LeetCode #ComputerScience #BinaryTrees #BinaryTreeJava #ZigZagTraversalJava #SpiralTraversalJava #BFSJava\n#Queue #Stack #TwoStacks #TreeAlgorithms #TreeDataStructure #TraversalAlgorithms #DepthFirstSearch #BreadthFirstSearch #CodingTutorial #LearnJava\n#Programming #Coding #InterviewPrep #SoftwareEngineering #CSFundamentals #ProblemSolving #BigO #TimeComplexity #SpaceComplexity #JavaDSA\n#DataStructuresInJava #AlgorithmTutorial #CodingQuestions #LeetCodeJava #LeetCodeProblems #BinaryTreeSeries #TechInterview #ProblemSolvingJava #TreeProblems #TraversalPatterns",
       "publishedAt": "2026-03-20T06:05:24-07:00",
       "durationSeconds": 576,
-      "views": 16,
+      "views": 17,
       "isShort": false,
       "playlists": [
         "PLYz3B3MBs9EkOvN_FsCkInJPJEWEIj9Sv"
@@ -436,7 +436,7 @@
       "description": "Bu videoda LeetCode’daki Asteroid Collision sorusunu beraber çözüyoruz.\nÇarpışan asteroidlerin mantığını stack kullanarak nasıl modelleyeceğimizi adım adım anlatıyorum.\n\nKafanda \"Neden stack?\", \"Nasıl çalışıyor bu mantık?\" gibi sorular varsa bu video sana göre.\nKod kısmına geçmeden önce sorunun mantığını oturtuyoruz, sonra beraber kodluyoruz.\n\n💬 Videoda neler var?\n\nSoruyu sade bir şekilde anlatıyorum\n\nStack’in neden işe yaradığını açıklıyorum\n\nKodu satır satır yazıp anlatıyorum\n\nUç durumları da beraber düşünüyoruz\n\nEğer sen de algoritma pratiği yapmak istiyorsan ya da stack konusunu daha iyi kavramak istiyorsan, beklerim! 🙌\nYeni videolar için abone olmayı unutma. 😊",
       "publishedAt": "2025-07-05T08:45:11-07:00",
       "durationSeconds": 1078,
-      "views": 123,
+      "views": 124,
       "isShort": false,
       "playlists": [
         "PLYz3B3MBs9EnmmWqu7Q0xJkNZP1BMnkAI"
@@ -532,7 +532,7 @@
       "description": "Selamlar\n\nBugün, Bağlantılı Liste (Linked List) kullanarak Kuyruk (Queue) veri yapısının nasıl implement edileceğini adım adım anlatıyoruz. Kuyruklar, veri yapılarında sıklıkla kullanılan ve FIFO (First In, First Out - İlk Giren İlk Çıkar) prensibiyle çalışan bir veri yapısıdır. Bağlantılı listeler ise, dinamik veri yapıları arasında ÇOK ÖNEMLİ bir yere sahiptir. Bu video sayesinde, kuyruk veri yapısını bağlantılı liste ile nasıl inşa edeceğinizi ve verimli bir şekilde nasıl kullanabileceğinizi öğreneceksiniz. Videoda, uygulama adımlarını ve kod örneklerini bulacaksınız. Kodlamaya meraklıysanız ya da veri yapıları konusunda kendinizi geliştirmek istiyorsanız, bu video tam size göre! Sorularınızın olması durumunda yorumlar kısmına beklerim. 😉\n\nEğer videoyu beğendiyseniz, kanalıma abone olmayı ve bildirimleri açmayı unutmayın! Yorumlarınızı da bekliyorum.\n\nİyi seyirler!\n\n#leetcodesolutions  #CodingChallenges\n#LeetCode, #LeetCodeSolutions, #CodingChallenges, #Programming, #Algorithms, #DataStructures, #InterviewPreparation, #CodingInterviews  #TechInterview  #DynamicProgramming, #Backtracking, #Recursion, #TreeTraversal, #GraphAlgorithms, #BinarySearch, #SortingAlgorithms, #LinkedList #LearnToCode, #CodingTutorials, #ProgrammingForBeginners #CodeWithMe, #DeveloperCommunity, #Motivation #DailyCoding#TechYouTuber, #SoftwareEngineering#CodingLifestyle #problemsolvingfun #stack #stackqueue#queue #queues#Yığın #Kuyruk #VeriYapıları #StackAlgoritmaları #QueueAlgoritmaları #YığınNedir #KuyrukNedir #YığınUygulamaları #KuyrukUygulamaları #YığınVeriYapısı #KuyrukVeriYapısı #StackVsQueue #YığınÖrnekleri #KuyrukÖrnekleri #VeriYapısıÇözümleri #YığınVeKuyrukFarkları #VeriYapılarıDersi #AlgoritmaVeVeriYapıları #ProgramlamaTemelleri #YığınKullanımı #KuyrukKullanımı #BilgisayarBilimi #YığınVeKuyrukİşlemleri #LIFO #FIFO #YığınKuyrukAlgoritmalar#Stack #Queue #DataStructures #StackAlgorithms #QueueAlgorithms #WhatIsStack #WhatIsQueue #StackApplications #QueueApplications #StackDataStructure #QueueDataStructure #StackVsQueue #StackExamples #QueueExamples #DataStructureSolutions #StackAndQueueDifference#DataStructures #Algorithms #DSA #Programming #Coding #InterviewPrep #SoftwareEngineering #TechInterview #LeetCode #CodeChallenges #ProblemSolving #BigO #Recursion #DynamicProgramming #GraphTheory #TreeTraversal #SortingAlgorithms #LinkedLists #BinarySearch #Stack #Queue #Array #HashTable #PriorityQueue #BinaryTree #GraphTraversal #Backtracking #GreedyAlgorithms #DivideAndConquer #SlidingWindow #TwoPointers #Trie #BitManipulation #Heaps #Graphs #Sets #StringManipulation #DynamicArrays #RecursionProblems #PathFinding #BreadthFirstSearch #DepthFirstSearch #MergeSort #QuickSort #BubbleSort #SelectionSort #InsertionSort #RadixSort #CountingSort #KMPAlgorithm #Knapsack #LongestCommonSubsequence #ShortestPath #BellmanFord #Dijkstra #Prim #Kruskal #MinimumSpanningTree #GraphProblems #TreeProblems #FloydWarshall #BinarySearchTree #HeapSort #DisjointSet #SegmentTree #AVLTree #FenwickTree #SplayTree #UnionFind #TopologicalSort #Matrix",
       "publishedAt": "2024-08-18T03:56:36-07:00",
       "durationSeconds": 917,
-      "views": 146,
+      "views": 147,
       "isShort": false,
       "playlists": [
         "PLYz3B3MBs9EnmmWqu7Q0xJkNZP1BMnkAI"
@@ -628,7 +628,7 @@
       "description": "Merhaba, \n\nBugün Trie veri yapısı ile ilgili yeni bir playlist'e başlıyoruz. Bu veri yapısı Hızlı Arama,  Dinamik Ekleme ve Silme, Alfabenin Hiyerarşik Temsili ve veri sıkıştırma amaçlı uygulamaları mevcut. \n\nBu videoda Trie veri yapısının mantığını ve implementasyonunu hakkında konuştuk. Herhangi bir sorunuz olması durumunda yorumlar kısmına beklerim. :)\n\nİyi seyirler.\n\n#leetcode #dynamicprogramming #recursion #javaprogramming #easysolution #problemsolving #algorithms #datastructures #algorithms #data-structure #algorithms #queue #stack #datastructuresandalgorithms #computerscience #yazılım #yazılımdersleri #yazılımmühendisliği #yazılımgeliştirme #yazılımcı #yazilim #bilgisayarprogramcılığı #bilgisayarmühendisliği #bilgisayarmühendisi #java #javaprogramming #leetcode #leetcodeproblems #leetcodequestions #leetcodechallenge #leetcodejava #leetcodethehardway #geeksforgeeksgate",
       "publishedAt": "2024-03-10T07:35:43-07:00",
       "durationSeconds": 2227,
-      "views": 175,
+      "views": 176,
       "isShort": false,
       "playlists": [
         "PLYz3B3MBs9El9l9DHCTEfBKyj8phEgTti"
@@ -676,7 +676,7 @@
       "description": "Merhaba\n\nBugün LCS konusuna devam ediyoruz. Bu problem iki string içerisinde en uzun ortak alt diziyi bulmaya yarayan algoritmayı içeren bir soru. Biz bu sorunun çözümüyle birlikte çok fazla problem çözebiliriz. Bu videoda da bu problemlerden birinin çözümünü paylaşıyorum. Soru çözüm videosunda bir dizi içerisinde en uzun palindromic alt dizinin uzunluğunu nasıl bulacağımızı detaylı bir şekilde anlattım. Sorularınız olursa yorumlar kısmına yazmaktan çekinmeyin. \n\nİyi seyirler.\nLeetcode Problem Linki: https://leetcode.com/problems/longest-palindromic-subsequence/\n\n#leetcode #dynamicprogramming #recursion #javaprogramming #easysolution #problemsolving #algorithms #datastructures",
       "publishedAt": "2024-01-10T11:07:27-08:00",
       "durationSeconds": 804,
-      "views": 238,
+      "views": 239,
       "isShort": false,
       "playlists": [
         "PLYz3B3MBs9Emy7PbU195IoM0nSLstjvTh"
@@ -808,7 +808,7 @@
       "description": "Merhaba arkadaşlar! \nBu videoda, LeetCode üzerindeki \"Unique Paths\" sorusunu nasıl çözeceğinizi ve sorunun çözümünü adım adım nasıl anlayabileceğinizi göstereceğim. Bu soruda, dinamik programlama konseptini kullanarak bir ızgarada farklı yolları hesaplayacağız.\n\nVideoyu Beğenmeyi, Paylaşmayı ve Abone Olmayı Unutmayın!\n\nEğer bu video size yardımcı olduysa, lütfen beğenmeyi unutmayın, böylece daha fazla kişiye ulaşabiliriz. Eğer problemle ilgili sorularınız varsa, lütfen yorumlar bölümünde paylaşın ve ben veya diğer izleyiciler size yardımcı olmaktan mutluluk duyarız.\n\n#leetcode #dynamicprogramming #recursion #javaprogramming #easysolution #problemsolving #algorithms #datastructures",
       "publishedAt": "2023-09-15T08:10:17-07:00",
       "durationSeconds": 1053,
-      "views": 460,
+      "views": 461,
       "isShort": false,
       "playlists": [
         "PLYz3B3MBs9Emy7PbU195IoM0nSLstjvTh"
@@ -820,7 +820,7 @@
       "description": "Merhaba arkadaşlar! \n\nBu videoda, LeetCode'in zorlu sorularından biri olan 'House Robber 2' sorusunun çözümünü inceleyeceğiz. \n\nSorunun mantığını, stratejisini ve kodlama adımlarını öğrenmek için videonun konsepti anlattığım kısmını izlemeyi unutmayın.\n\nSorularınız veya yorumlarınız varsa lütfen paylaşın. Abone olmayı ve beğenmeyi unutmayın, böylece daha fazla programlama içeriği için bildirimleri alabilirsiniz. \n\nİyi seyirler.\n\n#leetcode #dynamicprogramming #recursion #javaprogramming #easysolution #problemsolving #algorithms #datastructures",
       "publishedAt": "2023-09-03T01:53:30-07:00",
       "durationSeconds": 1222,
-      "views": 591,
+      "views": 592,
       "isShort": false,
       "playlists": [
         "PLYz3B3MBs9Emy7PbU195IoM0nSLstjvTh"
@@ -832,7 +832,7 @@
       "description": "Merhaba arkadaşlar! \nBu videoda, \"Maximum Sum of Non-Adjacent Elements\" problemini çözerek dinamik programlamanın temelini öğrenmeyi hedefliyoruz. Java dilini kullanarak adım adım ilerliyoruz ve 1 boyutlu DP konseptini örneklerle açıklıyoruz. En büyük toplamı nasıl elde edebileceğinizi öğrenmek için videoyu sonuna kadar izlemeyi unutmayın. Videoda dinamik programlamada optimizasyon yöntemlerinden olan \"Memoization\" ve \"Tabulation\" yöntemlerine ek olarak \"SPACE OPTİMİZATİON\" metodunu da öğreniyoruz. \n\n Beğenmeyi ve kanala abone olmayı unutmayın, iyi seyirler!\n\n#leetcode #dynamicprogramming #recursion #javaprogramming #easysolution #problemsolving #algorithms #datastructures",
       "publishedAt": "2023-08-20T00:00:11-07:00",
       "durationSeconds": 1714,
-      "views": 735,
+      "views": 736,
       "isShort": false,
       "playlists": [
         "PLYz3B3MBs9Emy7PbU195IoM0nSLstjvTh"
@@ -904,7 +904,7 @@
       "description": "",
       "publishedAt": "2023-07-17T13:27:34-07:00",
       "durationSeconds": 50,
-      "views": 360,
+      "views": 361,
       "isShort": true,
       "playlists": [
         "PLYz3B3MBs9EmEtbovIpZHZ2dyQF5AGJIX"
@@ -1092,7 +1092,7 @@
       "description": "Leetcode BLIND-75 Solutions: https://www.youtube.com/playlist?list=PLYz3B3MBs9EnnNxfkOZwbchV34b84H_1_\n\nProblem Link: https://leetcode.com/problems/subsets/description/\n\nBlind 75 Solutions Spread Sheet: https://docs.google.com/spreadsheets/d/1AoIbF_6hTNqNWyqk70MnpquTFKUhX0JCqqk7woqN7AQ/edit?usp=sharing\n\n#coding #programming #codinginterview #softwareengineering #javaprogramming #java",
       "publishedAt": "2023-05-29T10:38:31-07:00",
       "durationSeconds": 1150,
-      "views": 197,
+      "views": 198,
       "isShort": false,
       "playlists": [
         "PLYz3B3MBs9En1ER9rSSg6lP9jLm6f_OXt"
@@ -1526,7 +1526,7 @@
       "description": "",
       "publishedAt": null,
       "durationSeconds": 0,
-      "views": 832,
+      "views": 833,
       "isShort": true,
       "playlists": [
         "PLI2J2W2RuSxQ"
@@ -1560,7 +1560,7 @@
       "description": "",
       "publishedAt": null,
       "durationSeconds": 0,
-      "views": 661,
+      "views": 662,
       "isShort": true,
       "playlists": [
         "PLI2J2W2RuSxQ"
@@ -1596,7 +1596,7 @@
       "description": "",
       "publishedAt": null,
       "durationSeconds": 0,
-      "views": 454,
+      "views": 455,
       "isShort": true,
       "playlists": [
         "PLI2J2W2RuSxQ"
@@ -1608,7 +1608,7 @@
       "description": "",
       "publishedAt": null,
       "durationSeconds": 0,
-      "views": 275,
+      "views": 277,
       "isShort": true,
       "playlists": [
         "PLI2J2W2RuSxQ"

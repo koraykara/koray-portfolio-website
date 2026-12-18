@@ -3,7 +3,7 @@
     "handle": "@koraykara6270",
     "url": "https://www.youtube.com/@koraykara6270"
   },
-  "fetchedAt": "2026-12-17T10:57:27.276Z",
+  "fetchedAt": "2026-12-18T10:31:57.302Z",
   "playlists": [
     {
       "id": "PLI2J2W2RuSxQ",
@@ -90,7 +90,7 @@
       "description": "Bu videoda Binary Tree Zig-Zag (Spiral) Traversal konusunu kapsamlı şekilde ele alıyoruz. Zig-zag traversal, tree’yi level level (seviye seviye) gezer ama her seviyede yönü değiştirir:\n\n✅ Zig-zag mantığı:\n\nseviye: soldan sağa\n\nseviye: sağdan sola\n\nseviye: soldan sağa\n\n… böyle devam eder\n\nYani aslında bu problem, Level Order Traversal (BFS) üzerine “her seviyede yön değiştir” kuralı eklenmiş halidir. Bu yüzden level order’ı iyi anladıysan zig-zag da çok hızlı oturur.\n\nZig-zag traversal nerelerde kullanılır?\n\nHer seviyeyi ayrı ayrı işleyip yön değiştirmen gereken problemlerde\n\n“Zigzag Level Order Traversal” gibi LeetCode sorularında\n\nTree üzerinde “katman + yön” bilgisi istenen durumlarda\n\nYaklaşım 1: BFS (Queue) + yön bayrağı (en yaygın)\n\nTemel fikir:\n\nQueue ile level order gibi gez\n\nHer seviyede levelSize kadar node işlersin\n\nO seviyenin sonucunu:\n\nsoldan sağa gideceksen normal sırayla ekle\n\nsağdan sola gideceksen ters sırayla ekle (ör. index ile tersten yerleştir veya sona eklemek yerine başa ekle)\n\nHer seviye bitince yönü değiştir (leftToRight = !leftToRight)\n\nBu yöntem hem anlaşılır hem de interview’larda en çok beklenen çözümlerden biridir.\n\nYaklaşım 2: 2 Stack (klasik spiral çözüm)\n\nBazı çözümlerde 2 stack kullanılır:\n\nBir stack “soldan sağa” seviye için,\n\nDiğeri “sağdan sola” seviye için çalışır.\nBir stack boşalınca diğerine geçilir ve yön otomatik olarak değişmiş olur.\n\nEdge-case’ler\n\nBoş ağaç\n\nTek node\n\nÇok dengesiz (zincir) ağaç\n\nHer seviyede kaç node olduğu (levelSize) yönetimi\n\nKarmaşıklık\n\nZaman: O(n) (her node bir kez işlenir)\n\nEk bellek: O(w) (queue en geniş seviyeye kadar büyüyebilir; w = maximum width)\n\nBu dersin sonunda zig-zag traversal’ı Java’da rahatça yazabilecek ve level tabanlı traversal sorularında yön değiştirme mantığını sağlam şekilde oturtmuş olacaksın.\n\n#ZigZagTraversal #SpiralTraversal #BinaryTree #ZigzagLevelOrder #LevelOrderTraversal #BFS #TreeTraversal #Java #JavaProgramming #DataStructures\n#Algorithms #DSA #CodingInterview #LeetCode #ComputerScience #BinaryTrees #BinaryTreeJava #ZigZagTraversalJava #SpiralTraversalJava #BFSJava\n#Queue #Stack #TwoStacks #TreeAlgorithms #TreeDataStructure #TraversalAlgorithms #DepthFirstSearch #BreadthFirstSearch #CodingTutorial #LearnJava\n#Programming #Coding #InterviewPrep #SoftwareEngineering #CSFundamentals #ProblemSolving #BigO #TimeComplexity #SpaceComplexity #JavaDSA\n#DataStructuresInJava #AlgorithmTutorial #CodingQuestions #LeetCodeJava #LeetCodeProblems #BinaryTreeSeries #TechInterview #ProblemSolvingJava #TreeProblems #TraversalPatterns",
       "publishedAt": "2026-03-20T06:05:24-07:00",
       "durationSeconds": 576,
-      "views": 17,
+      "views": 18,
       "isShort": false,
       "playlists": [
         "PLYz3B3MBs9EkOvN_FsCkInJPJEWEIj9Sv"
@@ -580,7 +580,7 @@
       "description": "Selamlar\n\nBugün çok güzel ve popüler bir soruya bakıyoruz. Soru kısaca bizden bize verilen integer n değeri ile kaç farklı BST üretebileceğimizi soruyor. Videoda probleme nasıl yaklaşılması gerektiği konsept olarak anlatıldıktan sonra problemin çok basit bir kodlamaya nasıl dönüştüğünü göreceksiniz. Sorularınızın olması durumunda yorumlar kısmına beklerim.\n\nİyi seyirler.\n\n#leetcode #dynamicprogramming #recursion #javaprogramming #easysolution #problemsolving #algorithms #datastructures #algorithms #data-structure #algorithms #queue #stack #datastructuresandalgorithms #computerscience #yazılım #yazılımdersleri #yazılımmühendisliği #yazılımgeliştirme #yazılımcı #yazilim #bilgisayarprogramcılığı #bilgisayarmühendisliği #bilgisayarmühendisi #java #javaprogramming #leetcode #leetcodeproblems #leetcodequestions #leetcodechallenge #leetcodejava #leetcodethehardway #geeksforgeeksgate",
       "publishedAt": "2024-04-30T13:49:51-07:00",
       "durationSeconds": 1207,
-      "views": 337,
+      "views": 338,
       "isShort": false,
       "playlists": [
         "PLYz3B3MBs9Emy7PbU195IoM0nSLstjvTh"
@@ -700,7 +700,7 @@
       "description": "Merhaba\n\nBugün LCS sorusunun devamı niteliğinde bir soruya bakacağız. Geçtiğimiz 2 videoda LCS problemini memoization ve tabulation yöntemlerini kullanarak çözmüştük. Bu videoda da bize verilen 2 string'in LCS string değerini tabulation yöntemindeki dp array'ini kullanarak bulmaya çalıştık. \n\nİyi seyirller...\n\n#leetcode #dynamicprogramming #recursion #javaprogramming #easysolution #problemsolving #algorithms #datastructures",
       "publishedAt": "2023-11-28T13:00:33-08:00",
       "durationSeconds": 1015,
-      "views": 382,
+      "views": 388,
       "isShort": false,
       "playlists": [
         "PLYz3B3MBs9Emy7PbU195IoM0nSLstjvTh"
@@ -712,7 +712,7 @@
       "description": "Selamlar,\n\nBugün serinin bir önceki videosundaki soruyu memoization optimizasyon yöntemini  kullanarak çözmüştük. Bu videoda bu yöntemi kullanarak nasıl tabulation yöntemiyle çevirebileceğimizi göreceğiz.\n\n#leetcode #dynamicprogramming #recursion #javaprogramming #easysolution #problemsolving #algorithms #datastructures",
       "publishedAt": "2023-11-22T07:00:31-08:00",
       "durationSeconds": 942,
-      "views": 360,
+      "views": 361,
       "isShort": false,
       "playlists": [
         "PLYz3B3MBs9Emy7PbU195IoM0nSLstjvTh"
@@ -1538,7 +1538,7 @@
       "description": "",
       "publishedAt": null,
       "durationSeconds": 0,
-      "views": 856,
+      "views": 857,
       "isShort": true,
       "playlists": [
         "PLI2J2W2RuSxQ"
@@ -1608,7 +1608,7 @@
       "description": "",
       "publishedAt": null,
       "durationSeconds": 0,
-      "views": 282,
+      "views": 283,
       "isShort": true,
       "playlists": [
         "PLI2J2W2RuSxQ"

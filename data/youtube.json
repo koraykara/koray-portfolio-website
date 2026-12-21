@@ -3,7 +3,7 @@
     "handle": "@koraykara6270",
     "url": "https://www.youtube.com/@koraykara6270"
   },
-  "fetchedAt": "2026-12-20T10:07:15.468Z",
+  "fetchedAt": "2026-12-21T11:46:42.820Z",
   "playlists": [
     {
       "id": "PLI2J2W2RuSxQ",
@@ -162,7 +162,7 @@
       "description": "Bu videoda Binary Tree Iterative Inorder Traversal konusunu kapsamlı şekilde ele alıyoruz. Inorder traversal’ın temel sırası şöyledir:\n\n✅ Inorder sırası: Left → Root → Right\n\nBu derste inorder’u recursive değil, iterative şekilde yazıyoruz. Yani recursion kullanmadan, Stack ile inorder traversal mantığını kuruyoruz. Iterative inorder özellikle:\n\nÇok derin ağaçlarda recursion derinliği yüzünden risk almak istemediğinde\n\nInterview’da “recursive biliyorum, iterative de göstereyim” demek istediğinde\n\nStack’in tree traversal’larda nasıl “call stack” gibi çalıştığını anlamak istediğinde\n\nçok işine yarar.\n\nNeden iterative inorder biraz daha “tricky”?\n\nPreorder’da node’u görür görmez visit edersin. Inorder’da ise bir node’u ziyaret etmeden önce mutlaka sol tarafı sonuna kadar inmen gerekir. Recursion bunu otomatik yapar. Iterative yaklaşımda ise bu “sola inme” sürecini biz stack ile yönetiriz.\n\nTemel fikir:\n\n“Sol tarafa olabildiğince in” ve geçtiğin node’ları stack’e koy\n\nSol bittiğinde stack’ten pop et (bu node artık visit edilecek)\n\nSonra sağ çocuğa geç ve aynı işlemi tekrar et\n\nBu sayede inorder sırası (Left-Root-Right) bozulmadan korunur.\n\nBu videoda neleri netleştiriyoruz?\n\nRecursive inorder vs iterative inorder farkı\n\nStack ile “sola inme” ve “geri dönüp ziyaret etme” mantığı\n\n\n\nÖrnek ağaç üzerinde dry-run: stack’in içi adım adım nasıl değişiyor?\n\nEdge-case’ler: boş ağaç, tek node, sadece sol/sağ zincir ağaçlar\n\nKarmaşıklık:\n\nZaman: O(n) (her node push/pop ile toplamda sınırlı sayıda işlenir)\n\nEk bellek: O(h) (stack en fazla ağacın yüksekliği kadar büyür; worst-case O(n))\n\nBu dersin sonunda iterative inorder traversal’ı Java’da rahatça yazabilecek ve “stack ile tree traversal” mantığını çok daha sağlam oturtmuş olacaksın.\n\n\n#BinaryTree #InorderTraversal #IterativeTraversal #IterativeInorder #TreeTraversal #DFS #Stack #Java #JavaProgramming #DataStructures\n#Algorithms #DSA #CodingInterview #LeetCode #ComputerScience #BinaryTrees #BinaryTreeJava #InorderTraversalJava #StackDataStructure #JavaStack\n#DepthFirstSearch #TraversalAlgorithms #TreeAlgorithms #TreeDataStructure #CodingTutorial #LearnJava #Programming #Coding #InterviewPrep #SoftwareEngineering\n#CSFundamentals #ProblemSolving #BigO #TimeComplexity #SpaceComplexity #NonRecursive #IterativeDFS #JavaDSA #DataStructuresInJava #AlgorithmTutorial\n#CodingQuestions #LeetCodeProblems #BinaryTreeSeries #TechInterview #ProblemSolvingJava #TreeProblems #TraversalPatterns #DSAJava #CodingInJava #BinarySearchTree",
       "publishedAt": "2026-03-20T02:00:33-07:00",
       "durationSeconds": 602,
-      "views": 8,
+      "views": 9,
       "isShort": false,
       "playlists": [
         "PLYz3B3MBs9EkOvN_FsCkInJPJEWEIj9Sv"
@@ -580,7 +580,7 @@
       "description": "Selamlar\n\nBugün çok güzel ve popüler bir soruya bakıyoruz. Soru kısaca bizden bize verilen integer n değeri ile kaç farklı BST üretebileceğimizi soruyor. Videoda probleme nasıl yaklaşılması gerektiği konsept olarak anlatıldıktan sonra problemin çok basit bir kodlamaya nasıl dönüştüğünü göreceksiniz. Sorularınızın olması durumunda yorumlar kısmına beklerim.\n\nİyi seyirler.\n\n#leetcode #dynamicprogramming #recursion #javaprogramming #easysolution #problemsolving #algorithms #datastructures #algorithms #data-structure #algorithms #queue #stack #datastructuresandalgorithms #computerscience #yazılım #yazılımdersleri #yazılımmühendisliği #yazılımgeliştirme #yazılımcı #yazilim #bilgisayarprogramcılığı #bilgisayarmühendisliği #bilgisayarmühendisi #java #javaprogramming #leetcode #leetcodeproblems #leetcodequestions #leetcodechallenge #leetcodejava #leetcodethehardway #geeksforgeeksgate",
       "publishedAt": "2024-04-30T13:49:51-07:00",
       "durationSeconds": 1207,
-      "views": 339,
+      "views": 341,
       "isShort": false,
       "playlists": [
         "PLYz3B3MBs9Emy7PbU195IoM0nSLstjvTh"
@@ -808,7 +808,7 @@
       "description": "Merhaba arkadaşlar! \nBu videoda, LeetCode üzerindeki \"Unique Paths\" sorusunu nasıl çözeceğinizi ve sorunun çözümünü adım adım nasıl anlayabileceğinizi göstereceğim. Bu soruda, dinamik programlama konseptini kullanarak bir ızgarada farklı yolları hesaplayacağız.\n\nVideoyu Beğenmeyi, Paylaşmayı ve Abone Olmayı Unutmayın!\n\nEğer bu video size yardımcı olduysa, lütfen beğenmeyi unutmayın, böylece daha fazla kişiye ulaşabiliriz. Eğer problemle ilgili sorularınız varsa, lütfen yorumlar bölümünde paylaşın ve ben veya diğer izleyiciler size yardımcı olmaktan mutluluk duyarız.\n\n#leetcode #dynamicprogramming #recursion #javaprogramming #easysolution #problemsolving #algorithms #datastructures",
       "publishedAt": "2023-09-15T08:10:17-07:00",
       "durationSeconds": 1053,
-      "views": 464,
+      "views": 466,
       "isShort": false,
       "playlists": [
         "PLYz3B3MBs9Emy7PbU195IoM0nSLstjvTh"
@@ -820,7 +820,7 @@
       "description": "Merhaba arkadaşlar! \n\nBu videoda, LeetCode'in zorlu sorularından biri olan 'House Robber 2' sorusunun çözümünü inceleyeceğiz. \n\nSorunun mantığını, stratejisini ve kodlama adımlarını öğrenmek için videonun konsepti anlattığım kısmını izlemeyi unutmayın.\n\nSorularınız veya yorumlarınız varsa lütfen paylaşın. Abone olmayı ve beğenmeyi unutmayın, böylece daha fazla programlama içeriği için bildirimleri alabilirsiniz. \n\nİyi seyirler.\n\n#leetcode #dynamicprogramming #recursion #javaprogramming #easysolution #problemsolving #algorithms #datastructures",
       "publishedAt": "2023-09-03T01:53:30-07:00",
       "durationSeconds": 1222,
-      "views": 593,
+      "views": 596,
       "isShort": false,
       "playlists": [
         "PLYz3B3MBs9Emy7PbU195IoM0nSLstjvTh"
@@ -832,7 +832,7 @@
       "description": "Merhaba arkadaşlar! \nBu videoda, \"Maximum Sum of Non-Adjacent Elements\" problemini çözerek dinamik programlamanın temelini öğrenmeyi hedefliyoruz. Java dilini kullanarak adım adım ilerliyoruz ve 1 boyutlu DP konseptini örneklerle açıklıyoruz. En büyük toplamı nasıl elde edebileceğinizi öğrenmek için videoyu sonuna kadar izlemeyi unutmayın. Videoda dinamik programlamada optimizasyon yöntemlerinden olan \"Memoization\" ve \"Tabulation\" yöntemlerine ek olarak \"SPACE OPTİMİZATİON\" metodunu da öğreniyoruz. \n\n Beğenmeyi ve kanala abone olmayı unutmayın, iyi seyirler!\n\n#leetcode #dynamicprogramming #recursion #javaprogramming #easysolution #problemsolving #algorithms #datastructures",
       "publishedAt": "2023-08-20T00:00:11-07:00",
       "durationSeconds": 1714,
-      "views": 738,
+      "views": 741,
       "isShort": false,
       "playlists": [
         "PLYz3B3MBs9Emy7PbU195IoM0nSLstjvTh"
@@ -1080,7 +1080,7 @@
       "description": "Leetcode BLIND-75 Solutions: https://www.youtube.com/playlist?list=PLYz3B3MBs9EnnNxfkOZwbchV34b84H_1_\n\nProblem Link: https://leetcode.com/problems/combination-sum/description/\n\nBlind 75 Solutions Spread Sheet: https://docs.google.com/spreadsheets/d/1AoIbF_6hTNqNWyqk70MnpquTFKUhX0JCqqk7woqN7AQ/edit?usp=sharing\n\n#coding #programming #codinginterview #softwareengineering #javaprogramming #java",
       "publishedAt": "2023-06-02T13:14:05-07:00",
       "durationSeconds": 1027,
-      "views": 172,
+      "views": 173,
       "isShort": false,
       "playlists": [
         "PLYz3B3MBs9En1ER9rSSg6lP9jLm6f_OXt"
@@ -1092,7 +1092,7 @@
       "description": "Leetcode BLIND-75 Solutions: https://www.youtube.com/playlist?list=PLYz3B3MBs9EnnNxfkOZwbchV34b84H_1_\n\nProblem Link: https://leetcode.com/problems/subsets/description/\n\nBlind 75 Solutions Spread Sheet: https://docs.google.com/spreadsheets/d/1AoIbF_6hTNqNWyqk70MnpquTFKUhX0JCqqk7woqN7AQ/edit?usp=sharing\n\n#coding #programming #codinginterview #softwareengineering #javaprogramming #java",
       "publishedAt": "2023-05-29T10:38:31-07:00",
       "durationSeconds": 1150,
-      "views": 198,
+      "views": 199,
       "isShort": false,
       "playlists": [
         "PLYz3B3MBs9En1ER9rSSg6lP9jLm6f_OXt"
@@ -1560,7 +1560,7 @@
       "description": "",
       "publishedAt": null,
       "durationSeconds": 0,
-      "views": 663,
+      "views": 665,
       "isShort": true,
       "playlists": [
         "PLI2J2W2RuSxQ"
@@ -1596,7 +1596,7 @@
       "description": "",
       "publishedAt": null,
       "durationSeconds": 0,
-      "views": 460,
+      "views": 462,
       "isShort": true,
       "playlists": [
         "PLI2J2W2RuSxQ"
@@ -1608,7 +1608,7 @@
       "description": "",
       "publishedAt": null,
       "durationSeconds": 0,
-      "views": 286,
+      "views": 287,
       "isShort": true,
       "playlists": [
         "PLI2J2W2RuSxQ"

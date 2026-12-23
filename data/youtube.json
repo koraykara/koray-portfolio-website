@@ -3,7 +3,7 @@
     "handle": "@koraykara6270",
     "url": "https://www.youtube.com/@koraykara6270"
   },
-  "fetchedAt": "2026-12-22T11:33:00.233Z",
+  "fetchedAt": "2026-12-23T11:27:39.923Z",
   "playlists": [
     {
       "id": "PLI2J2W2RuSxQ",
@@ -676,7 +676,7 @@
       "description": "Merhaba\n\nBugün LCS konusuna devam ediyoruz. Bu problem iki string içerisinde en uzun ortak alt diziyi bulmaya yarayan algoritmayı içeren bir soru. Biz bu sorunun çözümüyle birlikte çok fazla problem çözebiliriz. Bu videoda da bu problemlerden birinin çözümünü paylaşıyorum. Soru çözüm videosunda bir dizi içerisinde en uzun palindromic alt dizinin uzunluğunu nasıl bulacağımızı detaylı bir şekilde anlattım. Sorularınız olursa yorumlar kısmına yazmaktan çekinmeyin. \n\nİyi seyirler.\nLeetcode Problem Linki: https://leetcode.com/problems/longest-palindromic-subsequence/\n\n#leetcode #dynamicprogramming #recursion #javaprogramming #easysolution #problemsolving #algorithms #datastructures",
       "publishedAt": "2024-01-10T11:07:27-08:00",
       "durationSeconds": 804,
-      "views": 240,
+      "views": 241,
       "isShort": false,
       "playlists": [
         "PLYz3B3MBs9Emy7PbU195IoM0nSLstjvTh"
@@ -856,7 +856,7 @@
       "description": "Dinamik programlama konusunda yeni bir seriye başlıyoruz! \n\nSerinin ilk videosu olan bu videoda dinamik programlanın ne olduğunu, ne tarz problemlere uygulanabileceğini ve soruları çözerken sıkça uygulanan optimizasyon tekniklerini açıkladık. \n\nFibonacci sorusunu memoization, tabulation ve space optimizasyon teknikleriyle çözdük. \n\nAbone olmayı unutmayın! 🚀🎥 \n\n#programlama  #DinamikProgramlama #fibonacci \n#leetcode #dynamicprogramming #recursion #javaprogramming #easysolution #problemsolving #algorithms #datastructures",
       "publishedAt": "2023-08-06T02:02:15-07:00",
       "durationSeconds": 1657,
-      "views": 6800,
+      "views": 6900,
       "isShort": false,
       "playlists": [
         "PLYz3B3MBs9Emy7PbU195IoM0nSLstjvTh"
@@ -988,7 +988,7 @@
       "description": "Bu videoda Graf veri yapısını kodda nasıl temsil edebilceğimizden bahsettik ve sıkça kullanılan 2 farklı yöntemi konuştuk. Detaylı açıklamaları ve çizimleri videoda görebilirsiniz.",
       "publishedAt": "2023-06-24T03:19:23-07:00",
       "durationSeconds": 838,
-      "views": 766,
+      "views": 767,
       "isShort": false,
       "playlists": [
         "PLYz3B3MBs9EmEtbovIpZHZ2dyQF5AGJIX"
@@ -1596,7 +1596,7 @@
       "description": "",
       "publishedAt": null,
       "durationSeconds": 0,
-      "views": 465,
+      "views": 466,
       "isShort": true,
       "playlists": [
         "PLI2J2W2RuSxQ"
@@ -1608,7 +1608,7 @@
       "description": "",
       "publishedAt": null,
       "durationSeconds": 0,
-      "views": 289,
+      "views": 290,
       "isShort": true,
       "playlists": [
         "PLI2J2W2RuSxQ"

@@ -3,7 +3,7 @@
     "handle": "@koraykara6270",
     "url": "https://www.youtube.com/@koraykara6270"
   },
-  "fetchedAt": "2026-12-27T11:08:53.780Z",
+  "fetchedAt": "2026-12-28T13:02:11.598Z",
   "playlists": [
     {
       "id": "PLI2J2W2RuSxQ",
@@ -628,7 +628,7 @@
       "description": "Merhaba, \n\nBugün Trie veri yapısı ile ilgili yeni bir playlist'e başlıyoruz. Bu veri yapısı Hızlı Arama,  Dinamik Ekleme ve Silme, Alfabenin Hiyerarşik Temsili ve veri sıkıştırma amaçlı uygulamaları mevcut. \n\nBu videoda Trie veri yapısının mantığını ve implementasyonunu hakkında konuştuk. Herhangi bir sorunuz olması durumunda yorumlar kısmına beklerim. :)\n\nİyi seyirler.\n\n#leetcode #dynamicprogramming #recursion #javaprogramming #easysolution #problemsolving #algorithms #datastructures #algorithms #data-structure #algorithms #queue #stack #datastructuresandalgorithms #computerscience #yazılım #yazılımdersleri #yazılımmühendisliği #yazılımgeliştirme #yazılımcı #yazilim #bilgisayarprogramcılığı #bilgisayarmühendisliği #bilgisayarmühendisi #java #javaprogramming #leetcode #leetcodeproblems #leetcodequestions #leetcodechallenge #leetcodejava #leetcodethehardway #geeksforgeeksgate",
       "publishedAt": "2024-03-10T07:35:43-07:00",
       "durationSeconds": 2227,
-      "views": 177,
+      "views": 178,
       "isShort": false,
       "playlists": [
         "PLYz3B3MBs9El9l9DHCTEfBKyj8phEgTti"
@@ -736,7 +736,7 @@
       "description": "Merhaba,\n\nBugün DP on Grids konusuyla alakalı bir soru çözeceğiz. Kodlamayı ve konsept olarak yaklaşımı yine seçip seçmeme (pick-non pick) konsepti ile yapacağız. Fakat bu sefer gidebileceğimiz yer 4 adet. Soruda bize verilen problemleri alt problemlere nasıl bölüp optimal çözüme ulaşacağımızı anlattık. \n\nProblem linki: https://leetcode.com/problems/longest-increasing-path-in-a-matrix/description/\n\n#leetcode #dynamicprogramming #recursion #javaprogramming #easysolution #problemsolving #algorithms #datastructures",
       "publishedAt": "2023-11-17T00:20:12-08:00",
       "durationSeconds": 1220,
-      "views": 259,
+      "views": 260,
       "isShort": false,
       "playlists": [
         "PLYz3B3MBs9Emy7PbU195IoM0nSLstjvTh"
@@ -832,7 +832,7 @@
       "description": "Merhaba arkadaşlar! \nBu videoda, \"Maximum Sum of Non-Adjacent Elements\" problemini çözerek dinamik programlamanın temelini öğrenmeyi hedefliyoruz. Java dilini kullanarak adım adım ilerliyoruz ve 1 boyutlu DP konseptini örneklerle açıklıyoruz. En büyük toplamı nasıl elde edebileceğinizi öğrenmek için videoyu sonuna kadar izlemeyi unutmayın. Videoda dinamik programlamada optimizasyon yöntemlerinden olan \"Memoization\" ve \"Tabulation\" yöntemlerine ek olarak \"SPACE OPTİMİZATİON\" metodunu da öğreniyoruz. \n\n Beğenmeyi ve kanala abone olmayı unutmayın, iyi seyirler!\n\n#leetcode #dynamicprogramming #recursion #javaprogramming #easysolution #problemsolving #algorithms #datastructures",
       "publishedAt": "2023-08-20T00:00:11-07:00",
       "durationSeconds": 1714,
-      "views": 746,
+      "views": 747,
       "isShort": false,
       "playlists": [
         "PLYz3B3MBs9Emy7PbU195IoM0nSLstjvTh"
@@ -856,7 +856,7 @@
       "description": "Dinamik programlama konusunda yeni bir seriye başlıyoruz! \n\nSerinin ilk videosu olan bu videoda dinamik programlanın ne olduğunu, ne tarz problemlere uygulanabileceğini ve soruları çözerken sıkça uygulanan optimizasyon tekniklerini açıkladık. \n\nFibonacci sorusunu memoization, tabulation ve space optimizasyon teknikleriyle çözdük. \n\nAbone olmayı unutmayın! 🚀🎥 \n\n#programlama  #DinamikProgramlama #fibonacci \n#leetcode #dynamicprogramming #recursion #javaprogramming #easysolution #problemsolving #algorithms #datastructures",
       "publishedAt": "2023-08-06T02:02:15-07:00",
       "durationSeconds": 1657,
-      "views": 6900,
+      "views": 7000,
       "isShort": false,
       "playlists": [
         "PLYz3B3MBs9Emy7PbU195IoM0nSLstjvTh"
@@ -892,7 +892,7 @@
       "description": "Merhaba arkadaşlar! \n\nBu videoda, LeetCode platformundaki \"Is Graph Bipartite? (Grafik İki Parçalı mı?)\" sorusunu çözeceğim. Bu soru, graf teorisi ve derinlik öncelikli arama (DFS) veya genişlik öncelikli arama (BFS) kullanarak çözebileceğimiz bir problemdir. (Ben videoda BFS yöntemini kullandım.)\n\nSorun kısaca şöyle: Bize bir graf veriliyor ve bu grafın düğümlerini iki gruba ayırmamızı istiyor. Her iki gruptaki düğümler, grafın kenarlarıyla bağlanmaması gerek. Yani, aynı gruptaki düğümler arasında kenar olmamalıdır. Amacımız, verilen grafın iki renk kullanarak iki gruba ayrılıp ayrılamayacağını belirlemektir. Bu tür problemler, sosyal ağ analizi, harita düzenleme ve veritabanı yönetimi gibi birçok alanda uygulamalı olarak karşımıza çıkabilir.\n\nBu videoyu izleyerek, \"Is Bipartite?\" sorusunun nasıl çözüleceğini adım adım göreceksiniz. Graf teorisine ve DFS/BFS algoritmalarının nasıl uygulanacağına dair temel bilgilere sahip olacaksınız.\n\nAyrıca, çözümün karmaşıklığı ve neden bu yaklaşımın tercih edildiğini de açıklayarak, algoritmanın nasıl çalıştığını daha iyi anlamış olacaksınız.\n\nKanalıma abone olmayı ve videoyu beğenmeyi unutmayın, böylece algoritmalar ve programlama konularında daha fazla içerik üretmeme destek olmuş olursunuz.\n\nTeşekkürler, iyi seyirler!",
       "publishedAt": "2023-07-18T07:30:04-07:00",
       "durationSeconds": 1716,
-      "views": 243,
+      "views": 245,
       "isShort": false,
       "playlists": [
         "PLYz3B3MBs9EmEtbovIpZHZ2dyQF5AGJIX"
@@ -928,7 +928,7 @@
       "description": "Bu videoda bir undirected Graf'da herhangi bir döngü (Cycle) bulunup bulunmadığını algılamak için bir algoritma geliştirdik. Sorunun konsept ve kodlama olarak çözümünü videoda bulabilirsiniz.",
       "publishedAt": "2023-07-08T07:30:17-07:00",
       "durationSeconds": 1056,
-      "views": 213,
+      "views": 214,
       "isShort": false,
       "playlists": [
         "PLYz3B3MBs9EmEtbovIpZHZ2dyQF5AGJIX"
@@ -1446,7 +1446,7 @@
       "description": "Leetcode BLIND-75 Solutions: https://www.youtube.com/playlist?list=PLYz3B3MBs9EnnNxfkOZwbchV34b84H_1_\n\nBlind 75 Solutions Spread Sheet: https://docs.google.com/spreadsheets/d/1AoIbF_6hTNqNWyqk70MnpquTFKUhX0JCqqk7woqN7AQ/edit?usp=sharing\n\n#coding #programming #codinginterview #softwareengineering",
       "publishedAt": "2023-02-03T13:56:45-08:00",
       "durationSeconds": 1031,
-      "views": 390,
+      "views": 392,
       "isShort": false,
       "playlists": [
         "PLYz3B3MBs9EnnNxfkOZwbchV34b84H_1_"
@@ -1526,7 +1526,7 @@
       "description": "",
       "publishedAt": null,
       "durationSeconds": 0,
-      "views": 843,
+      "views": 845,
       "isShort": true,
       "playlists": [
         "PLI2J2W2RuSxQ"
@@ -1538,7 +1538,7 @@
       "description": "",
       "publishedAt": null,
       "durationSeconds": 0,
-      "views": 861,
+      "views": 863,
       "isShort": true,
       "playlists": [
         "PLI2J2W2RuSxQ"
@@ -1550,7 +1550,7 @@
       "description": "",
       "publishedAt": null,
       "durationSeconds": 0,
-      "views": 79,
+      "views": 86,
       "isShort": true,
       "playlists": []
     },
@@ -1560,7 +1560,7 @@
       "description": "",
       "publishedAt": null,
       "durationSeconds": 0,
-      "views": 675,
+      "views": 683,
       "isShort": true,
       "playlists": [
         "PLI2J2W2RuSxQ"
@@ -1572,7 +1572,7 @@
       "description": "",
       "publishedAt": null,
       "durationSeconds": 0,
-      "views": 305,
+      "views": 307,
       "isShort": true,
       "playlists": [
         "PLI2J2W2RuSxQ"
@@ -1596,7 +1596,7 @@
       "description": "",
       "publishedAt": null,
       "durationSeconds": 0,
-      "views": 474,
+      "views": 479,
       "isShort": true,
       "playlists": [
         "PLI2J2W2RuSxQ"
@@ -1608,7 +1608,7 @@
       "description": "",
       "publishedAt": null,
       "durationSeconds": 0,
-      "views": 307,
+      "views": 317,
       "isShort": true,
       "playlists": [
         "PLI2J2W2RuSxQ"

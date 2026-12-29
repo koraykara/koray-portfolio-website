@@ -3,7 +3,7 @@
     "handle": "@koraykara6270",
     "url": "https://www.youtube.com/@koraykara6270"
   },
-  "fetchedAt": "2026-12-28T13:02:11.598Z",
+  "fetchedAt": "2026-12-29T12:29:08.333Z",
   "playlists": [
     {
       "id": "PLI2J2W2RuSxQ",
@@ -126,7 +126,7 @@
       "description": "Bu videoda Binary Tree Diameter (ağacın çapı) kavramını kapsamlı şekilde anlatıyoruz ve Java ile nasıl çözüldüğünü netleştiriyoruz.\n\n✅ Diameter (çap) nedir?\nBinary tree’nin çapı, ağaç içindeki iki düğüm arasındaki en uzun yolun uzunluğudur.\nBu yol root’tan geçmek zorunda değildir — ağacın herhangi bir yerinde olabilir.\n\nÖnemli not: Bazı kaynaklar diameter’ı edge sayısı ile, bazıları node sayısı ile ölçer.\nLeetCode “Diameter of Binary Tree” probleminde genellikle edge sayısı üzerinden cevap beklenir. (Videoda hangi tanımı kullandığını baştan net söylemek yeterli.)\n\nTemel fikir (en doğru düşünme şekli)\n\nHer düğümü “tepe noktası” gibi düşün:\n\nO düğümden sola doğru en uzun derinlik (left height)\n\nO düğümden sağa doğru en uzun derinlik (right height)\n\nEğer bir yol o düğümden geçiyorsa, o yolun uzunluğu kabaca:\nleftHeight + rightHeight (edge tanımı için)\n(node tanımı kullanıyorsan +1 gibi bir fark eklenebilir)\n\nVe diameter aslında tüm düğümler için bu değerin maksimumu.\n\nNeden postorder / bottom-up DFS?\n\nDiameter hesaplamak için her node’un “çocuklarından gelen height bilgisine” ihtiyacın var. Bu yüzden en doğal akış:\n\nÖnce sol ve sağ alt ağaçların height’ını hesapla\n\nSonra o node üzerinden geçen “en uzun yolu” güncelle\n\nArdından parent’a height döndür\n\nBu yaklaşım sayesinde:\n\nHer node bir kez işlenir (tekrar tekrar height hesaplamazsın)\n\n“height + diameter güncelleme” aynı DFS içinde yapılır\n\nBu videoda neleri netleştiriyoruz?\n\nDiameter tanımı (root’tan geçmek zorunda değil!)\n\nHeight ile diameter arasındaki bağlantı\n\nBottom-up DFS mantığı (postorder düşünme)\n\nEdge-case’ler: boş ağaç, tek node, zincir ağaç (diameter = n-1 edge)\n\nKarmaşıklık:\n\nZaman: O(n)\n\nEk bellek: O(h) (recursion stack)\n\nBu dersin sonunda diameter sorularında “height topla + global maksimumu güncelle” mantığını çok net kuracak ve Java ile temiz bir çözüm yazabileceksin.\n\n#DiameterOfBinaryTree #BinaryTree #TreeDiameter #Java #JavaProgramming #BinaryTreeJava #DataStructures #Algorithms #DSA #CodingInterview\n#LeetCode #ComputerScience #DFS #Recursion #PostorderTraversal #TreeHeight #MaximumDepth #TreeDepth #TreeProblems #TreeAlgorithms\n#TreeDataStructure #DepthFirstSearch #AlgorithmTutorial #CodingTutorial #LearnJava #Programming #Coding #InterviewPrep #SoftwareEngineering #CSFundamentals\n#ProblemSolving #BigO #TimeComplexity #SpaceComplexity #JavaDSA #DataStructuresInJava #CodingQuestions #LeetCodeJava #LeetCodeProblems #BinaryTreeSeries\n#TechInterview #ProblemSolvingJava #TreeDP #BottomUpDP #BinaryTrees #LongestPath #EdgeCount #NodeCount #BinaryTreeRecursion #HeightAndDiameter",
       "publishedAt": "2026-03-20T05:46:48-07:00",
       "durationSeconds": 880,
-      "views": 13,
+      "views": 14,
       "isShort": false,
       "playlists": [
         "PLYz3B3MBs9EkOvN_FsCkInJPJEWEIj9Sv"
@@ -222,7 +222,7 @@
       "description": "Bu videoda Binary Tree Inorder Traversal konusunu kapsamlı şekilde ele alıyoruz. Inorder traversal, bir binary tree’de düğümleri belirli bir sırayla ziyaret etme yöntemidir ve temel kuralı şudur:\n\n✅ Inorder sırası: Left → Root → Right\n\nBu yaklaşım özellikle Binary Search Tree (BST) yapılarında çok kritik bir yere sahiptir; çünkü BST üzerinde inorder traversal uyguladığınızda, düğümler genellikle küçükten büyüğe sıralı şekilde elde edilir (BST kuralı: sol alt ağaç - kök - sağ alt ağaç). Bu yüzden inorder traversal, “ağacı sıralı olarak okumak”, “veriyi artan sırada almak”, “BST doğrulamak” gibi birçok problemde en temel araçlardan biridir.\n\nBu videoda öğreneceklerin\n\nInorder traversal mantığı: Neden önce sol alt ağaç, sonra kök, sonra sağ alt ağaç?\n\nRecursive yaklaşım: En yaygın ve en anlaşılır yöntem. Çağrı yığını (call stack) nasıl çalışır?\n\nIterative yaklaşım (Stack ile): Recursion kullanmadan inorder nasıl yazılır? Stack neden gerekiyor?\n\nTraversal karşılaştırması: Preorder / Inorder / Postorder farkı, hangi senaryoda hangisi seçilir?\n\nKarmaşıklık:\n\nZaman: O(n) (her node bir kez ziyaret edilir)\n\nEk bellek: recursive’de O(h) (ağacın yüksekliği), iterative’de de stack nedeniyle benzer\n\nSık yapılan hatalar: “Left-Root-Right” sırasını karıştırmak, stack kullanımında yanlış push/pop, null kontrolleri.\n\n📌 Eğer ağaç (tree) sorularında zorlanıyorsan, inorder traversal’ı iyi oturtmak sana hem LeetCode sorularında hem de coding interview’lerde ciddi hız kazandırır.\n\n#BinaryTree#InorderTraversal#Inorder#TreeTraversal#DFS#DepthFirstSearch#DataStructures#Algorithms#DSA#CodingInterview#LeetCode#Java#JavaProgramming#ComputerScience#BinarySearchTree#BST#Recursive#Recursion#Stack#IterativeTraversal#TreeAlgorithms#TreeDataStructure#BinaryTrees#LeetCodeJava#InterviewPrep#SoftwareEngineering#AlgorithmTutorial#DataStructuresInJava#TreeProblems#TraversalAlgorithms#InorderTraversalJava#BinaryTreeJava#BSTTraversal#SortedTraversal#TreeBasics#TreeConcepts#CodingTutorial#LearnJava#Programming#Coding#TechInterview#CSFundamentals#ProblemSolving#BigO#TimeComplexity#SpaceComplexity#CallStack#StackDataStructure#CodingQuestions#LeetCodeProblems",
       "publishedAt": "2026-01-25T04:01:59-08:00",
       "durationSeconds": 341,
-      "views": 55,
+      "views": 56,
       "isShort": false,
       "playlists": [
         "PLYz3B3MBs9EkOvN_FsCkInJPJEWEIj9Sv"
@@ -460,7 +460,7 @@
       "description": "Bu bölümde konuğum Hüseyin Ömer ile yazılım kariyerinde yurt dışına açılma yolculuğunu konuştuk. Türkiye’den Kanada’ya göç, ardından Microsoft’ta yazılımcı olarak işe başlama süreci, Silikon Vadisi tarzı mülakatlar ve FAANG’e giriş için altın değerinde tavsiyeler bu videoda!\n\nKonuştuğumuz Başlıca Konular:\n\nKanada’ya göç süreci ve yazılımcı olarak yerleşmek\n\nMicrosoft mülakatları nasıl geçiyor?\n\nLeetCode ve teknik hazırlık süreci\n\nGitHub projeleri, sistem tasarımı ve algoritmalar\n\nFAANG’e başvuran Türk yazılımcılara özel öneriler\n\nEğer sen de yazılım kariyerini yurt dışına taşımayı düşünüyorsan ya da FAANG şirketlerine hazırlanıyorsan, bu videoyu mutlaka sonuna kadar izle!\n\n📌 Konuğum Hüseyin Ömer Güray hakkında:\n\n🔗 LinkedIn: linkedin.com/in/huseyinomerguray\n🌐 Projesi: cornerstrikers.com\n\n🔔 Abone olmayı unutma ve videoyu beğenerek bize destek olabilirsin!",
       "publishedAt": "2025-05-02T10:00:20-07:00",
       "durationSeconds": 3711,
-      "views": 853,
+      "views": 854,
       "isShort": false,
       "playlists": [
         "PLYz3B3MBs9Ekp3zlDQ7POJ2h8f2VNamPx"
@@ -580,7 +580,7 @@
       "description": "Selamlar\n\nBugün çok güzel ve popüler bir soruya bakıyoruz. Soru kısaca bizden bize verilen integer n değeri ile kaç farklı BST üretebileceğimizi soruyor. Videoda probleme nasıl yaklaşılması gerektiği konsept olarak anlatıldıktan sonra problemin çok basit bir kodlamaya nasıl dönüştüğünü göreceksiniz. Sorularınızın olması durumunda yorumlar kısmına beklerim.\n\nİyi seyirler.\n\n#leetcode #dynamicprogramming #recursion #javaprogramming #easysolution #problemsolving #algorithms #datastructures #algorithms #data-structure #algorithms #queue #stack #datastructuresandalgorithms #computerscience #yazılım #yazılımdersleri #yazılımmühendisliği #yazılımgeliştirme #yazılımcı #yazilim #bilgisayarprogramcılığı #bilgisayarmühendisliği #bilgisayarmühendisi #java #javaprogramming #leetcode #leetcodeproblems #leetcodequestions #leetcodechallenge #leetcodejava #leetcodethehardway #geeksforgeeksgate",
       "publishedAt": "2024-04-30T13:49:51-07:00",
       "durationSeconds": 1207,
-      "views": 343,
+      "views": 345,
       "isShort": false,
       "playlists": [
         "PLYz3B3MBs9Emy7PbU195IoM0nSLstjvTh"
@@ -664,7 +664,7 @@
       "description": "Merhaba,\n\nBugün Leetcode'da Hard kategorisinde bir Backtracing soruna bakacağız. Bu problem satranç oyunundan esinlenerek üretilmiş bir problem. N×N’lik bir satranç tahtasına (orjinal satranç tahtası 8×8’lik olmakla beraber problem tahtanın küçültülmüş bir kısmında tasarlanmıştır) N adet vezirin birbirini yemeden nasıl yerleştirileceği tartışılır. Bilindiği üzere satranç oyununda vezirler satır sütün veya diyagonal olarak (ileri, geri, sağa, sola veya istenilen bir çapraz yöne) istedikleri kadar hareket edebilmektedirler.\n\nVideoda sorunun konsept olarak nasıl çözülebileceğini tartıştık ve sonrasında çözümü kodladık. Herhangi bir sorunuz olursa yorumlar kısmına beklerim.\n\nİyi seyirler.",
       "publishedAt": "2024-01-12T07:43:11-08:00",
       "durationSeconds": 2372,
-      "views": 227,
+      "views": 228,
       "isShort": false,
       "playlists": [
         "PLYz3B3MBs9En1ER9rSSg6lP9jLm6f_OXt"
@@ -700,7 +700,7 @@
       "description": "Merhaba\n\nBugün LCS sorusunun devamı niteliğinde bir soruya bakacağız. Geçtiğimiz 2 videoda LCS problemini memoization ve tabulation yöntemlerini kullanarak çözmüştük. Bu videoda da bize verilen 2 string'in LCS string değerini tabulation yöntemindeki dp array'ini kullanarak bulmaya çalıştık. \n\nİyi seyirller...\n\n#leetcode #dynamicprogramming #recursion #javaprogramming #easysolution #problemsolving #algorithms #datastructures",
       "publishedAt": "2023-11-28T13:00:33-08:00",
       "durationSeconds": 1015,
-      "views": 389,
+      "views": 390,
       "isShort": false,
       "playlists": [
         "PLYz3B3MBs9Emy7PbU195IoM0nSLstjvTh"
@@ -724,7 +724,7 @@
       "description": "Merhaba,\n\nBugün Longest Common Subsequence (LCS), sorusuna bakarak String'ler içerisinde dinamik programlama konseptine giriş yapmış olduk. Konseptin anlaşılması için en önemli adımları da anlattığım bu videoda bize verilen 2 string içerindeki en uzun ortak alt diziyi nasıl bulabileceğimizi öğreneceksiniz.\n\nProblem Linki: https://leetcode.com/problems/longest-common-subsequence/\n\n#leetcode #dynamicprogramming #recursion #javaprogramming #easysolution #problemsolving #algorithms #datastructures",
       "publishedAt": "2023-11-18T02:42:44-08:00",
       "durationSeconds": 1620,
-      "views": 551,
+      "views": 552,
       "isShort": false,
       "playlists": [
         "PLYz3B3MBs9Emy7PbU195IoM0nSLstjvTh"
@@ -832,7 +832,7 @@
       "description": "Merhaba arkadaşlar! \nBu videoda, \"Maximum Sum of Non-Adjacent Elements\" problemini çözerek dinamik programlamanın temelini öğrenmeyi hedefliyoruz. Java dilini kullanarak adım adım ilerliyoruz ve 1 boyutlu DP konseptini örneklerle açıklıyoruz. En büyük toplamı nasıl elde edebileceğinizi öğrenmek için videoyu sonuna kadar izlemeyi unutmayın. Videoda dinamik programlamada optimizasyon yöntemlerinden olan \"Memoization\" ve \"Tabulation\" yöntemlerine ek olarak \"SPACE OPTİMİZATİON\" metodunu da öğreniyoruz. \n\n Beğenmeyi ve kanala abone olmayı unutmayın, iyi seyirler!\n\n#leetcode #dynamicprogramming #recursion #javaprogramming #easysolution #problemsolving #algorithms #datastructures",
       "publishedAt": "2023-08-20T00:00:11-07:00",
       "durationSeconds": 1714,
-      "views": 747,
+      "views": 748,
       "isShort": false,
       "playlists": [
         "PLYz3B3MBs9Emy7PbU195IoM0nSLstjvTh"
@@ -1056,7 +1056,7 @@
       "description": "Leetcode BLIND-75 Solutions: https://www.youtube.com/playlist?list=PLYz3B3MBs9EnnNxfkOZwbchV34b84H_1_\n\nProblem Link: https://leetcode.com/problems/subsets-ii/description/\n\nBlind 75 Solutions Spread Sheet: https://docs.google.com/spreadsheets/d/1AoIbF_6hTNqNWyqk70MnpquTFKUhX0JCqqk7woqN7AQ/edit?usp=sharing\n\n#coding #programming #codinginterview #softwareengineering #javaprogramming #java",
       "publishedAt": "2023-06-04T05:39:20-07:00",
       "durationSeconds": 1021,
-      "views": 57,
+      "views": 58,
       "isShort": false,
       "playlists": [
         "PLYz3B3MBs9En1ER9rSSg6lP9jLm6f_OXt"
@@ -1068,7 +1068,7 @@
       "description": "Leetcode BLIND-75 Solutions: https://www.youtube.com/playlist?list=PLYz3B3MBs9EnnNxfkOZwbchV34b84H_1_\n\nProblem Link: https://leetcode.com/problems/permutations/\n\nBlind 75 Solutions Spread Sheet: https://docs.google.com/spreadsheets/d/1AoIbF_6hTNqNWyqk70MnpquTFKUhX0JCqqk7woqN7AQ/edit?usp=sharing\n\n#coding #programming #codinginterview #softwareengineering #javaprogramming #java",
       "publishedAt": "2023-06-04T02:40:32-07:00",
       "durationSeconds": 1039,
-      "views": 73,
+      "views": 74,
       "isShort": false,
       "playlists": [
         "PLYz3B3MBs9En1ER9rSSg6lP9jLm6f_OXt"
@@ -1080,7 +1080,7 @@
       "description": "Leetcode BLIND-75 Solutions: https://www.youtube.com/playlist?list=PLYz3B3MBs9EnnNxfkOZwbchV34b84H_1_\n\nProblem Link: https://leetcode.com/problems/combination-sum/description/\n\nBlind 75 Solutions Spread Sheet: https://docs.google.com/spreadsheets/d/1AoIbF_6hTNqNWyqk70MnpquTFKUhX0JCqqk7woqN7AQ/edit?usp=sharing\n\n#coding #programming #codinginterview #softwareengineering #javaprogramming #java",
       "publishedAt": "2023-06-02T13:14:05-07:00",
       "durationSeconds": 1027,
-      "views": 174,
+      "views": 175,
       "isShort": false,
       "playlists": [
         "PLYz3B3MBs9En1ER9rSSg6lP9jLm6f_OXt"
@@ -1092,7 +1092,7 @@
       "description": "Leetcode BLIND-75 Solutions: https://www.youtube.com/playlist?list=PLYz3B3MBs9EnnNxfkOZwbchV34b84H_1_\n\nProblem Link: https://leetcode.com/problems/subsets/description/\n\nBlind 75 Solutions Spread Sheet: https://docs.google.com/spreadsheets/d/1AoIbF_6hTNqNWyqk70MnpquTFKUhX0JCqqk7woqN7AQ/edit?usp=sharing\n\n#coding #programming #codinginterview #softwareengineering #javaprogramming #java",
       "publishedAt": "2023-05-29T10:38:31-07:00",
       "durationSeconds": 1150,
-      "views": 199,
+      "views": 200,
       "isShort": false,
       "playlists": [
         "PLYz3B3MBs9En1ER9rSSg6lP9jLm6f_OXt"
@@ -1526,7 +1526,7 @@
       "description": "",
       "publishedAt": null,
       "durationSeconds": 0,
-      "views": 845,
+      "views": 846,
       "isShort": true,
       "playlists": [
         "PLI2J2W2RuSxQ"
@@ -1538,7 +1538,7 @@
       "description": "",
       "publishedAt": null,
       "durationSeconds": 0,
-      "views": 863,
+      "views": 865,
       "isShort": true,
       "playlists": [
         "PLI2J2W2RuSxQ"
@@ -1550,7 +1550,7 @@
       "description": "",
       "publishedAt": null,
       "durationSeconds": 0,
-      "views": 86,
+      "views": 89,
       "isShort": true,
       "playlists": []
     },
@@ -1560,7 +1560,7 @@
       "description": "",
       "publishedAt": null,
       "durationSeconds": 0,
-      "views": 683,
+      "views": 690,
       "isShort": true,
       "playlists": [
         "PLI2J2W2RuSxQ"
@@ -1572,7 +1572,7 @@
       "description": "",
       "publishedAt": null,
       "durationSeconds": 0,
-      "views": 307,
+      "views": 313,
       "isShort": true,
       "playlists": [
         "PLI2J2W2RuSxQ"
@@ -1596,7 +1596,7 @@
       "description": "",
       "publishedAt": null,
       "durationSeconds": 0,
-      "views": 479,
+      "views": 488,
       "isShort": true,
       "playlists": [
         "PLI2J2W2RuSxQ"
@@ -1608,7 +1608,7 @@
       "description": "",
       "publishedAt": null,
       "durationSeconds": 0,
-      "views": 317,
+      "views": 328,
       "isShort": true,
       "playlists": [
         "PLI2J2W2RuSxQ"
